@@ -1,0 +1,12 @@
+{
+  "version": "phase4-workflow-fixture-v1",
+  "description": "Synthetic research workflow checks over the Phase 3 enterprise corpus. Each task lists sources judged directly or supportingly relevant. An empty list indicates deliberately absent evidence.",
+  "cases": [
+    {"id":"r01","question":"Compare the backup and disaster recovery policies","subquestions":["Nightly database backup snapshots","Recovery time objective"],"relevant_sources":[["database-backup.txt","disaster-recovery.txt"],["disaster-recovery.txt","database-backup.txt"]]},
+    {"id":"r02","question":"Expense reimbursement and parental leave","relevant_sources":[["expense-policy.txt"],["parental-leave.txt"]]},
+    {"id":"r03","question":"Investigate retention and an unknown subject","subquestions":["Customer support ticket retention","Lunar zephyr tax code"],"relevant_sources":[["data-retention.txt","legal-hold.txt"],[]]},
+    {"id":"r04","question":"Xylophone quantum mars","relevant_sources":[[]]},
+    {"id":"r05","question":"Investigate API throttling","subquestions":["HTTP 429","Retry-After header"],"relevant_sources":[["api-rate-limits.txt"],["api-rate-limits.txt"]]},
+    {"id":"r06","question":"How do staff regain access after losing their login credentials?","relevant_sources":[["password-reset.txt","mfa-policy.txt"]]}
+  ]
+}

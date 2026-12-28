@@ -1,0 +1,689 @@
+{
+  "workflow_version": "extractive-research-v1",
+  "fixture_version": "phase4-workflow-fixture-v1",
+  "corpus_sha256": "3ce58bc6ac07e668890b758a8b864d4f3084b87ca0369180879dd9419581c6cd",
+  "fixture_sha256": "50dc4eb66dc80cd092ae2cd3b747875ca3ab5f4b51b116924dd30ec3ab6a1770",
+  "summary": {
+    "workflows": 6,
+    "tasks": 10,
+    "unique_citations_per_workflow": 6,
+    "exact_resolutions": 6,
+    "exact_source_quotes": 6,
+    "matching_source_hashes": 6,
+    "matching_fixture_bytes": 6,
+    "citation_references": 9,
+    "relevant_citation_references": 9,
+    "labeled_citation_precision": 1.0,
+    "tasks_with_labeled_evidence": 8,
+    "tasks_with_expected_source_found": 7,
+    "tasks_without_labeled_evidence": 2,
+    "correct_abstentions": 2
+  },
+  "records": [
+    {
+      "case_id": "r01",
+      "latency_ms": 280.89129997533746,
+      "result": {
+        "workflow_version": "extractive-research-v1",
+        "question": "Compare the backup and disaster recovery policies",
+        "status": "evidence_found",
+        "answer": "Verified source excerpts found for 2 of 2 research tasks. Review the cited excerpts for source statements.",
+        "findings": [
+          {
+            "task_id": 1,
+            "question": "Nightly database backup snapshots",
+            "status": "evidence_found",
+            "citation_ids": [
+              "d69e3bdb-4f37-5ec6-9f3d-73edf4c213ad",
+              "951bc0fd-485d-50de-98d3-d49797dd9d37"
+            ]
+          },
+          {
+            "task_id": 2,
+            "question": "Recovery time objective",
+            "status": "evidence_found",
+            "citation_ids": [
+              "951bc0fd-485d-50de-98d3-d49797dd9d37",
+              "d69e3bdb-4f37-5ec6-9f3d-73edf4c213ad"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "citation_id": "d69e3bdb-4f37-5ec6-9f3d-73edf4c213ad",
+            "chunk_id": "d69e3bdb-4f37-5ec6-9f3d-73edf4c213ad",
+            "document_id": "ccb0b8eb-57ac-4379-a2eb-188d5783d1c7",
+            "filename": "database-backup.txt",
+            "sha256": "71bef200518eb1e93df9db012155e1dfe08cf1ef5628133098b6cc8334d6f4c7",
+            "ordinal": 0,
+            "start_offset": 0,
+            "end_offset": 202,
+            "quote": "Database backups run every night at 02:00 UTC. Encrypted snapshots are stored in a separate recovery account for 35 days. Restore tests are performed quarterly. The recovery point objective is 24 hours.",
+            "url": "/api/v1/citations/d69e3bdb-4f37-5ec6-9f3d-73edf4c213ad?sha256=71bef200518eb1e93df9db012155e1dfe08cf1ef5628133098b6cc8334d6f4c7&start=0&end=202"
+          },
+          {
+            "citation_id": "951bc0fd-485d-50de-98d3-d49797dd9d37",
+            "chunk_id": "951bc0fd-485d-50de-98d3-d49797dd9d37",
+            "document_id": "ff5c8887-53cc-4016-b9e2-44a7780023ef",
+            "filename": "disaster-recovery.txt",
+            "sha256": "701aef087b98cd5a645448911c574048c9776f680dd6cac109943583f7d9890a",
+            "ordinal": 0,
+            "start_offset": 0,
+            "end_offset": 232,
+            "quote": "The disaster recovery runbook requires restoring database snapshots, validating application integrity and switching traffic to a standby region. The recovery time objective is four hours and the recovery point objective is 24 hours.",
+            "url": "/api/v1/citations/951bc0fd-485d-50de-98d3-d49797dd9d37?sha256=701aef087b98cd5a645448911c574048c9776f680dd6cac109943583f7d9890a&start=0&end=232"
+          }
+        ],
+        "trace": [
+          {
+            "stage": "plan",
+            "tasks": [
+              "Nightly database backup snapshots",
+              "Recovery time objective"
+            ],
+            "max_attempts_per_task": 2
+          },
+          {
+            "stage": "retrieve",
+            "task_id": 1,
+            "query": "Nightly database backup snapshots",
+            "mode": "reranked",
+            "retrieved": 5,
+            "supported": 2
+          },
+          {
+            "stage": "retrieve",
+            "task_id": 2,
+            "query": "Recovery time objective",
+            "mode": "reranked",
+            "retrieved": 5,
+            "supported": 2
+          },
+          {
+            "stage": "verify",
+            "candidate_count": 4,
+            "verified_references": 4,
+            "unique_citations": 2,
+            "rejected": 0
+          },
+          {
+            "stage": "compose",
+            "status": "evidence_found",
+            "supported_tasks": 2
+          }
+        ]
+      },
+      "citation_checks": [
+        {
+          "citation_id": "d69e3bdb-4f37-5ec6-9f3d-73edf4c213ad",
+          "filename": "database-backup.txt",
+          "resolved_exactly": true,
+          "quote_matches_source": true,
+          "source_hash_matches": true,
+          "original_matches_fixture": true
+        },
+        {
+          "citation_id": "951bc0fd-485d-50de-98d3-d49797dd9d37",
+          "filename": "disaster-recovery.txt",
+          "resolved_exactly": true,
+          "quote_matches_source": true,
+          "source_hash_matches": true,
+          "original_matches_fixture": true
+        }
+      ],
+      "task_checks": [
+        {
+          "task_id": 1,
+          "expected_relevant_sources": [
+            "database-backup.txt",
+            "disaster-recovery.txt"
+          ],
+          "returned_sources": [
+            "database-backup.txt",
+            "disaster-recovery.txt"
+          ],
+          "relevant_references": 2,
+          "expected_source_found": true,
+          "correct_abstention": false
+        },
+        {
+          "task_id": 2,
+          "expected_relevant_sources": [
+            "disaster-recovery.txt",
+            "database-backup.txt"
+          ],
+          "returned_sources": [
+            "disaster-recovery.txt",
+            "database-backup.txt"
+          ],
+          "relevant_references": 2,
+          "expected_source_found": true,
+          "correct_abstention": false
+        }
+      ]
+    },
+    {
+      "case_id": "r02",
+      "latency_ms": 262.3242000117898,
+      "result": {
+        "workflow_version": "extractive-research-v1",
+        "question": "Expense reimbursement and parental leave",
+        "status": "evidence_found",
+        "answer": "Verified source excerpts found for 2 of 2 research tasks. Review the cited excerpts for source statements.",
+        "findings": [
+          {
+            "task_id": 1,
+            "question": "Expense reimbursement",
+            "status": "evidence_found",
+            "citation_ids": [
+              "cdb22467-29e6-52d1-8a19-fb35d105ac30"
+            ]
+          },
+          {
+            "task_id": 2,
+            "question": "parental leave",
+            "status": "evidence_found",
+            "citation_ids": [
+              "3615629c-7412-5616-a363-40f7ad21fb91"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "citation_id": "cdb22467-29e6-52d1-8a19-fb35d105ac30",
+            "chunk_id": "cdb22467-29e6-52d1-8a19-fb35d105ac30",
+            "document_id": "0276080d-3606-40d6-bf1d-271f51b9968f",
+            "filename": "expense-policy.txt",
+            "sha256": "305d4af094de5fbcc678b561a1faa90d586117a3e537182c9cd11fd101491b73",
+            "ordinal": 0,
+            "start_offset": 0,
+            "end_offset": 210,
+            "quote": "Employees must submit travel expense reimbursement claims within 30 calendar days of the trip. Attach itemized receipts for purchases over $25. Managers approve eligible business expenses in the finance portal.",
+            "url": "/api/v1/citations/cdb22467-29e6-52d1-8a19-fb35d105ac30?sha256=305d4af094de5fbcc678b561a1faa90d586117a3e537182c9cd11fd101491b73&start=0&end=210"
+          },
+          {
+            "citation_id": "3615629c-7412-5616-a363-40f7ad21fb91",
+            "chunk_id": "3615629c-7412-5616-a363-40f7ad21fb91",
+            "document_id": "21951ef4-86ef-476b-8616-ce9ad1be68bb",
+            "filename": "parental-leave.txt",
+            "sha256": "23fa474867e8eb7fdb4cedf2c48da4b92ca8f4698b1b36ccf1a127441105d113",
+            "ordinal": 0,
+            "start_offset": 0,
+            "end_offset": 179,
+            "quote": "Eligible full-time employees receive 16 weeks of paid parental leave after the birth or adoption of a child. Notify human resources four weeks in advance when reasonably possible.",
+            "url": "/api/v1/citations/3615629c-7412-5616-a363-40f7ad21fb91?sha256=23fa474867e8eb7fdb4cedf2c48da4b92ca8f4698b1b36ccf1a127441105d113&start=0&end=179"
+          }
+        ],
+        "trace": [
+          {
+            "stage": "plan",
+            "tasks": [
+              "Expense reimbursement",
+              "parental leave"
+            ],
+            "max_attempts_per_task": 2
+          },
+          {
+            "stage": "retrieve",
+            "task_id": 1,
+            "query": "Expense reimbursement",
+            "mode": "reranked",
+            "retrieved": 5,
+            "supported": 1
+          },
+          {
+            "stage": "retrieve",
+            "task_id": 2,
+            "query": "parental leave",
+            "mode": "reranked",
+            "retrieved": 5,
+            "supported": 1
+          },
+          {
+            "stage": "verify",
+            "candidate_count": 2,
+            "verified_references": 2,
+            "unique_citations": 2,
+            "rejected": 0
+          },
+          {
+            "stage": "compose",
+            "status": "evidence_found",
+            "supported_tasks": 2
+          }
+        ]
+      },
+      "citation_checks": [
+        {
+          "citation_id": "cdb22467-29e6-52d1-8a19-fb35d105ac30",
+          "filename": "expense-policy.txt",
+          "resolved_exactly": true,
+          "quote_matches_source": true,
+          "source_hash_matches": true,
+          "original_matches_fixture": true
+        },
+        {
+          "citation_id": "3615629c-7412-5616-a363-40f7ad21fb91",
+          "filename": "parental-leave.txt",
+          "resolved_exactly": true,
+          "quote_matches_source": true,
+          "source_hash_matches": true,
+          "original_matches_fixture": true
+        }
+      ],
+      "task_checks": [
+        {
+          "task_id": 1,
+          "expected_relevant_sources": [
+            "expense-policy.txt"
+          ],
+          "returned_sources": [
+            "expense-policy.txt"
+          ],
+          "relevant_references": 1,
+          "expected_source_found": true,
+          "correct_abstention": false
+        },
+        {
+          "task_id": 2,
+          "expected_relevant_sources": [
+            "parental-leave.txt"
+          ],
+          "returned_sources": [
+            "parental-leave.txt"
+          ],
+          "relevant_references": 1,
+          "expected_source_found": true,
+          "correct_abstention": false
+        }
+      ]
+    },
+    {
+      "case_id": "r03",
+      "latency_ms": 256.6746999800671,
+      "result": {
+        "workflow_version": "extractive-research-v1",
+        "question": "Investigate retention and an unknown subject",
+        "status": "partial_evidence",
+        "answer": "Verified source excerpts found for 1 of 2 research tasks. Review the cited excerpts for source statements.",
+        "findings": [
+          {
+            "task_id": 1,
+            "question": "Customer support ticket retention",
+            "status": "evidence_found",
+            "citation_ids": [
+              "a91e04f1-0b0e-5e10-a0dd-a8730ebf8d2d"
+            ]
+          },
+          {
+            "task_id": 2,
+            "question": "Lunar zephyr tax code",
+            "status": "insufficient_evidence",
+            "citation_ids": []
+          }
+        ],
+        "citations": [
+          {
+            "citation_id": "a91e04f1-0b0e-5e10-a0dd-a8730ebf8d2d",
+            "chunk_id": "a91e04f1-0b0e-5e10-a0dd-a8730ebf8d2d",
+            "document_id": "d4659fbc-fda0-4c7d-b352-ed6c73111ac9",
+            "filename": "data-retention.txt",
+            "sha256": "3409f60681fa8bd3c21485cc4d20c6c3547865c52c8a46df62927bdbaf4adf54",
+            "ordinal": 0,
+            "start_offset": 0,
+            "end_offset": 220,
+            "quote": "Customer support ticket records are retained for 24 months after closure. The scheduled retention job permanently removes expired tickets unless a litigation hold is active. Audit logs have a separate retention schedule.",
+            "url": "/api/v1/citations/a91e04f1-0b0e-5e10-a0dd-a8730ebf8d2d?sha256=3409f60681fa8bd3c21485cc4d20c6c3547865c52c8a46df62927bdbaf4adf54&start=0&end=220"
+          }
+        ],
+        "trace": [
+          {
+            "stage": "plan",
+            "tasks": [
+              "Customer support ticket retention",
+              "Lunar zephyr tax code"
+            ],
+            "max_attempts_per_task": 2
+          },
+          {
+            "stage": "retrieve",
+            "task_id": 1,
+            "query": "Customer support ticket retention",
+            "mode": "reranked",
+            "retrieved": 5,
+            "supported": 1
+          },
+          {
+            "stage": "retrieve",
+            "task_id": 2,
+            "query": "Lunar zephyr tax code",
+            "mode": "reranked",
+            "retrieved": 5,
+            "supported": 0
+          },
+          {
+            "stage": "refine",
+            "task_id": 2,
+            "query": "zephyr lunar code tax"
+          },
+          {
+            "stage": "retrieve",
+            "task_id": 2,
+            "query": "zephyr lunar code tax",
+            "mode": "lexical",
+            "retrieved": 1,
+            "supported": 0
+          },
+          {
+            "stage": "verify",
+            "candidate_count": 1,
+            "verified_references": 1,
+            "unique_citations": 1,
+            "rejected": 0
+          },
+          {
+            "stage": "compose",
+            "status": "partial_evidence",
+            "supported_tasks": 1
+          }
+        ]
+      },
+      "citation_checks": [
+        {
+          "citation_id": "a91e04f1-0b0e-5e10-a0dd-a8730ebf8d2d",
+          "filename": "data-retention.txt",
+          "resolved_exactly": true,
+          "quote_matches_source": true,
+          "source_hash_matches": true,
+          "original_matches_fixture": true
+        }
+      ],
+      "task_checks": [
+        {
+          "task_id": 1,
+          "expected_relevant_sources": [
+            "data-retention.txt",
+            "legal-hold.txt"
+          ],
+          "returned_sources": [
+            "data-retention.txt"
+          ],
+          "relevant_references": 1,
+          "expected_source_found": true,
+          "correct_abstention": false
+        },
+        {
+          "task_id": 2,
+          "expected_relevant_sources": [],
+          "returned_sources": [],
+          "relevant_references": 0,
+          "expected_source_found": false,
+          "correct_abstention": true
+        }
+      ]
+    },
+    {
+      "case_id": "r04",
+      "latency_ms": 162.83270000712946,
+      "result": {
+        "workflow_version": "extractive-research-v1",
+        "question": "Xylophone quantum mars",
+        "status": "insufficient_evidence",
+        "answer": "Insufficient verified source evidence for the research question.",
+        "findings": [
+          {
+            "task_id": 1,
+            "question": "Xylophone quantum mars",
+            "status": "insufficient_evidence",
+            "citation_ids": []
+          }
+        ],
+        "citations": [],
+        "trace": [
+          {
+            "stage": "plan",
+            "tasks": [
+              "Xylophone quantum mars"
+            ],
+            "max_attempts_per_task": 2
+          },
+          {
+            "stage": "retrieve",
+            "task_id": 1,
+            "query": "Xylophone quantum mars",
+            "mode": "reranked",
+            "retrieved": 5,
+            "supported": 0
+          },
+          {
+            "stage": "refine",
+            "task_id": 1,
+            "query": "xylophone quantum mars"
+          },
+          {
+            "stage": "retrieve",
+            "task_id": 1,
+            "query": "xylophone quantum mars",
+            "mode": "lexical",
+            "retrieved": 0,
+            "supported": 0
+          },
+          {
+            "stage": "verify",
+            "candidate_count": 0,
+            "verified_references": 0,
+            "unique_citations": 0,
+            "rejected": 0
+          },
+          {
+            "stage": "compose",
+            "status": "insufficient_evidence",
+            "supported_tasks": 0
+          }
+        ]
+      },
+      "citation_checks": [],
+      "task_checks": [
+        {
+          "task_id": 1,
+          "expected_relevant_sources": [],
+          "returned_sources": [],
+          "relevant_references": 0,
+          "expected_source_found": false,
+          "correct_abstention": true
+        }
+      ]
+    },
+    {
+      "case_id": "r05",
+      "latency_ms": 235.86239997530356,
+      "result": {
+        "workflow_version": "extractive-research-v1",
+        "question": "Investigate API throttling",
+        "status": "evidence_found",
+        "answer": "Verified source excerpts found for 2 of 2 research tasks. Review the cited excerpts for source statements.",
+        "findings": [
+          {
+            "task_id": 1,
+            "question": "HTTP 429",
+            "status": "evidence_found",
+            "citation_ids": [
+              "6ace092a-fd5c-5872-8368-fc6f6526aff4"
+            ]
+          },
+          {
+            "task_id": 2,
+            "question": "Retry-After header",
+            "status": "evidence_found",
+            "citation_ids": [
+              "6ace092a-fd5c-5872-8368-fc6f6526aff4"
+            ]
+          }
+        ],
+        "citations": [
+          {
+            "citation_id": "6ace092a-fd5c-5872-8368-fc6f6526aff4",
+            "chunk_id": "6ace092a-fd5c-5872-8368-fc6f6526aff4",
+            "document_id": "b9ef3500-458f-4db6-aa33-f15246f91be6",
+            "filename": "api-rate-limits.txt",
+            "sha256": "016e350e32f37c09c2ff280a0df3e812fca88a63453ba05987c3a6d964b86830",
+            "ordinal": 0,
+            "start_offset": 0,
+            "end_offset": 177,
+            "quote": "The public API permits 120 requests per minute per application key. Excess requests return HTTP 429 and a Retry-After header. Clients should use exponential backoff with jitter.",
+            "url": "/api/v1/citations/6ace092a-fd5c-5872-8368-fc6f6526aff4?sha256=016e350e32f37c09c2ff280a0df3e812fca88a63453ba05987c3a6d964b86830&start=0&end=177"
+          }
+        ],
+        "trace": [
+          {
+            "stage": "plan",
+            "tasks": [
+              "HTTP 429",
+              "Retry-After header"
+            ],
+            "max_attempts_per_task": 2
+          },
+          {
+            "stage": "retrieve",
+            "task_id": 1,
+            "query": "HTTP 429",
+            "mode": "reranked",
+            "retrieved": 1,
+            "supported": 1
+          },
+          {
+            "stage": "retrieve",
+            "task_id": 2,
+            "query": "Retry-After header",
+            "mode": "reranked",
+            "retrieved": 5,
+            "supported": 1
+          },
+          {
+            "stage": "verify",
+            "candidate_count": 2,
+            "verified_references": 2,
+            "unique_citations": 1,
+            "rejected": 0
+          },
+          {
+            "stage": "compose",
+            "status": "evidence_found",
+            "supported_tasks": 2
+          }
+        ]
+      },
+      "citation_checks": [
+        {
+          "citation_id": "6ace092a-fd5c-5872-8368-fc6f6526aff4",
+          "filename": "api-rate-limits.txt",
+          "resolved_exactly": true,
+          "quote_matches_source": true,
+          "source_hash_matches": true,
+          "original_matches_fixture": true
+        }
+      ],
+      "task_checks": [
+        {
+          "task_id": 1,
+          "expected_relevant_sources": [
+            "api-rate-limits.txt"
+          ],
+          "returned_sources": [
+            "api-rate-limits.txt"
+          ],
+          "relevant_references": 1,
+          "expected_source_found": true,
+          "correct_abstention": false
+        },
+        {
+          "task_id": 2,
+          "expected_relevant_sources": [
+            "api-rate-limits.txt"
+          ],
+          "returned_sources": [
+            "api-rate-limits.txt"
+          ],
+          "relevant_references": 1,
+          "expected_source_found": true,
+          "correct_abstention": false
+        }
+      ]
+    },
+    {
+      "case_id": "r06",
+      "latency_ms": 166.0050000064075,
+      "result": {
+        "workflow_version": "extractive-research-v1",
+        "question": "How do staff regain access after losing their login credentials?",
+        "status": "insufficient_evidence",
+        "answer": "Insufficient verified source evidence for the research question.",
+        "findings": [
+          {
+            "task_id": 1,
+            "question": "How do staff regain access after losing their login credentials",
+            "status": "insufficient_evidence",
+            "citation_ids": []
+          }
+        ],
+        "citations": [],
+        "trace": [
+          {
+            "stage": "plan",
+            "tasks": [
+              "How do staff regain access after losing their login credentials"
+            ],
+            "max_attempts_per_task": 2
+          },
+          {
+            "stage": "retrieve",
+            "task_id": 1,
+            "query": "How do staff regain access after losing their login credentials",
+            "mode": "reranked",
+            "retrieved": 5,
+            "supported": 0
+          },
+          {
+            "stage": "refine",
+            "task_id": 1,
+            "query": "credentials access losing regain"
+          },
+          {
+            "stage": "retrieve",
+            "task_id": 1,
+            "query": "credentials access losing regain",
+            "mode": "lexical",
+            "retrieved": 3,
+            "supported": 0
+          },
+          {
+            "stage": "verify",
+            "candidate_count": 0,
+            "verified_references": 0,
+            "unique_citations": 0,
+            "rejected": 0
+          },
+          {
+            "stage": "compose",
+            "status": "insufficient_evidence",
+            "supported_tasks": 0
+          }
+        ]
+      },
+      "citation_checks": [],
+      "task_checks": [
+        {
+          "task_id": 1,
+          "expected_relevant_sources": [
+            "password-reset.txt",
+            "mfa-policy.txt"
+          ],
+          "returned_sources": [],
+          "relevant_references": 0,
+          "expected_source_found": false,
+          "correct_abstention": false
+        }
+      ]
+    }
+  ]
+}

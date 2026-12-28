@@ -1,0 +1,29 @@
+name: Release candidate verification
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --require-hashes --only-binary=:all: -r requirements.lock
+      - run: python -m pip check
+      - run: python -m unittest discover -s tests -v
+      - run: python -m compileall -q rag_platform evaluation scripts
+      - run: node --check rag_platform/static/app.js
+      - run: python -m evaluation.run_phase5 --security-fixture evaluation/phase6_security_cases.json --output /tmp/phase6-quality.json
+      - run: python -m pip install pip-audit==2.10.1 && python -m pip_audit -r requirements.txt --no-deps --disable-pip --strict
+      - run: docker build -t enterprise-rag:0.6.0-rc1 .
+      - run: docker run --rm --entrypoint caddy -e RAG_PUBLIC_ORIGIN=https://localhost:8443 -v "$PWD/deploy/Caddyfile:/etc/caddy/Caddyfile:ro" caddy:2-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0 validate --config /etc/caddy/Caddyfile --adapter caddyfile

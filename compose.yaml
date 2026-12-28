@@ -1,0 +1,84 @@
+services:
+  app:
+    build:
+      context: .
+    image: enterprise-rag:0.6.0-rc1
+    environment:
+      RAG_DB: /data/platform.sqlite3
+      RAG_PORT: "8000"
+      RAG_COMPUTE_CONCURRENCY: "2"
+      RAG_PUBLIC_ORIGIN: ${RAG_PUBLIC_ORIGIN:?Set the HTTPS public origin}
+      RAG_AUTH_MODE: jwt
+      RAG_JWT_ISSUER: ${RAG_JWT_ISSUER:?Set the issuer}
+      RAG_JWT_AUDIENCE: ${RAG_JWT_AUDIENCE:?Set the resource audience}
+      RAG_JWT_CLIENT_ID: ${RAG_JWT_CLIENT_ID:?Set the trusted client ID}
+      RAG_JWT_SCOPE: ${RAG_JWT_SCOPE:-rag.access}
+      RAG_JWT_JWKS: /run/config/jwks.json
+      RAG_STORAGE_KEY_FILE: /run/secrets/storage_key
+      RAG_METRICS_TOKEN_FILE: /run/secrets/metrics_token
+      RAG_AUDIT_STDOUT: "1"
+    volumes:
+      - rag-data:/data
+      - type: bind
+        source: ${RAG_JWKS_DIR:?Set a directory containing trusted jwks.json}
+        target: /run/config
+        read_only: true
+    secrets:
+      - metrics_token
+      - storage_key
+    ports:
+      - "${RAG_BIND_ADDRESS:-127.0.0.1}:${RAG_HTTPS_PORT:-8443}:${RAG_HTTPS_PORT:-8443}"
+      - "${RAG_BIND_ADDRESS:-127.0.0.1}:${RAG_HTTP_PORT:-8080}:80"
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m,mode=1777
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 128
+    cpus: "2.0"
+    mem_limit: 1536m
+    stop_grace_period: 75s
+    restart: unless-stopped
+    logging:
+      driver: local
+      options:
+        max-size: "20m"
+        max-file: "5"
+  proxy:
+    image: caddy:2-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0
+    network_mode: service:app
+    depends_on:
+      app:
+        condition: service_healthy
+    environment:
+      RAG_PUBLIC_ORIGIN: ${RAG_PUBLIC_ORIGIN:?Set the HTTPS public origin}
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    read_only: true
+    tmpfs:
+      - /tmp:size=32m,mode=1777
+    cap_drop: [ALL]
+    cap_add: [NET_BIND_SERVICE]
+    security_opt:
+      - no-new-privileges:true
+    pids_limit: 128
+    mem_limit: 256m
+    stop_grace_period: 75s
+    restart: unless-stopped
+    logging:
+      driver: local
+      options:
+        max-size: "10m"
+        max-file: "5"
+volumes:
+  rag-data:
+  caddy-data:
+  caddy-config:
+secrets:
+  metrics_token:
+    file: ${RAG_METRICS_TOKEN_FILE:?Set a local metrics bearer-token file}
+  storage_key:
+    file: ${RAG_STORAGE_KEY_FILE:?Set a separate storage encryption key file}

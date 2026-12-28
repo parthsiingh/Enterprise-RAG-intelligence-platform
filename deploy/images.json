@@ -1,0 +1,5 @@
+{
+  "python": {"reference": "python:3.12.16-slim-bookworm@sha256:632b142d1919e68b62ff253ce73cec78dc0ea7ae7809f096f50e36311ac3d0b2", "platforms_verified": ["linux/amd64", "linux/arm64"]},
+  "caddy": {"reference": "caddy:2-alpine@sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0", "reported_version": "v2.11.9", "platforms_verified": ["linux/amd64", "linux/arm64"]},
+  "verification": "OCI index manifests were fetched from Docker Hub registry and the content digests independently recomputed. Image layers were not pulled or executed."
+}

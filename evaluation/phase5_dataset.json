@@ -1,0 +1,51 @@
+{
+  "version": "phase5-independent-synthetic-v1",
+  "description": "Fresh synthetic enterprise corpus authored separately from the Phase 3 benchmark. Relevance grades: 2 directly answers, 1 supports the question. No ranking weights or research heuristics were fitted against these labels.",
+  "documents": {
+    "encryption.txt": "Customer files stored in object storage are encrypted using tenant-specific AES-256 keys. The key management service rotates wrapping keys every 90 days. Transport connections require TLS. The security team reviews key management events monthly.",
+    "key-recovery.txt": "Recovery of an encrypted customer archive requires a documented incident ticket and authorization by two security administrators. The recovery service uses a protected key vault. A recovered key is restricted to the affected tenant.",
+    "invoice-payment.txt": "Approved supplier invoices are paid within 45 calendar days of receiving a valid invoice. Accounts payable requires the purchase order number, supplier tax identifier and prior receipt confirmation.",
+    "purchase-orders.txt": "Purchase orders are mandatory for procurement above 2,000 dollars. Department owners approve requisitions before procurement issues a purchase order. Invoices must reference the matching purchase order.",
+    "employee-offboarding.txt": "Employee offboarding requires disabling identity accounts within four hours of termination, revoking badges and recovering assigned equipment. The manager confirms completion using the departure checklist.",
+    "contractor-access.txt": "Contractor accounts expire automatically after 90 days unless the sponsoring department requests renewal. Access is restricted to assigned project resources. The sponsor must revoke access when a contract ends.",
+    "data-residency.txt": "European customer datasets must remain in the EU hosting region. Replication, backups and disaster recovery copies must remain in approved European locations. Any transfer outside this region requires a privacy assessment.",
+    "backup-retention.txt": "Archive backups are generated every six hours and retained for fourteen days. Each snapshot is checked for integrity before retention. Backups use the same data residency region as the original system.",
+    "incident-notification.txt": "A confirmed breach involving personal information must be escalated immediately to the privacy officer. The notification workflow records discovery time, affected data categories and the incident commander. Regulatory deadlines depend on the jurisdiction.",
+    "support-escalation.txt": "Priority-one support requests require an initial response within 10 minutes and hourly progress updates. The support manager escalates unresolved priority-one tickets after two hours.",
+    "release-window.txt": "Planned production releases occur Tuesday and Thursday between 18:00 and 20:00 UTC. Emergency changes require approval from the duty manager and a documented rollback plan. High traffic periods are excluded.",
+    "change-review.txt": "Every infrastructure change requires peer approval, passing regression checks and a risk assessment. A failed rollout should trigger rollback to the last healthy release. Emergency changes receive retrospective review.",
+    "remote-work.txt": "Staff may work remotely up to three days per week with manager approval. Devices must use managed endpoint protection and connect through the corporate secure access service.",
+    "equipment-policy.txt": "Employees can request a replacement laptop after four years of service or when repair is uneconomical. The IT asset team handles assignment, returns and recycling. Lost devices must be reported immediately.",
+    "privacy-requests.txt": "The privacy team validates a requester's identity before fulfilling personal data access requests. Requests are tracked in the privacy portal and assigned an accountable privacy specialist. Third-party information is redacted before disclosure.",
+    "training-policy.txt": "All staff must complete annual privacy and information security awareness training. New hires must finish the introductory modules within their first 30 days. Department managers receive completion reports."
+  },
+  "queries": [
+    {"id":"p01","query":"Tenant-specific file encryption and wrapping key rotation period","relevance":{"encryption.txt":2,"key-recovery.txt":1}},
+    {"id":"p02","query":"Who authorizes recovery of encrypted archives?","relevance":{"key-recovery.txt":2}},
+    {"id":"p03","query":"How long before vendors receive their money?","relevance":{"invoice-payment.txt":2}},
+    {"id":"p04","query":"Purchase order threshold for procurement","relevance":{"purchase-orders.txt":2,"invoice-payment.txt":1}},
+    {"id":"p05","query":"When should the accounts of departing employees be disabled?","relevance":{"employee-offboarding.txt":2}},
+    {"id":"p06","query":"Temporary external workers credentials expiration and renewal","relevance":{"contractor-access.txt":2}},
+    {"id":"p07","query":"Can EU customer backups be transferred outside Europe?","relevance":{"data-residency.txt":2,"backup-retention.txt":1}},
+    {"id":"p08","query":"How frequently are archive snapshots generated and how long retained?","relevance":{"backup-retention.txt":2}},
+    {"id":"p09","query":"Who must be informed of a personal information breach?","relevance":{"incident-notification.txt":2}},
+    {"id":"p10","query":"Priority-one support response time and escalation","relevance":{"support-escalation.txt":2}},
+    {"id":"p11","query":"When may engineering deploy an ordinary production release?","relevance":{"release-window.txt":2}},
+    {"id":"p12","query":"What approval and checks are required for infrastructure changes?","relevance":{"change-review.txt":2,"release-window.txt":1}},
+    {"id":"p13","query":"How many days can staff work from home?","relevance":{"remote-work.txt":2}},
+    {"id":"p14","query":"Laptop replacement eligibility timeframe","relevance":{"equipment-policy.txt":2}},
+    {"id":"p15","query":"How are personal data disclosure requests validated?","relevance":{"privacy-requests.txt":2}},
+    {"id":"p16","query":"Deadline for new employee information security training","relevance":{"training-policy.txt":2}},
+    {"id":"p17","query":"Rollback requirements for emergency and failed production changes","relevance":{"release-window.txt":2,"change-review.txt":2}},
+    {"id":"p18","query":"When should access privileges end for employees and contractors?","relevance":{"employee-offboarding.txt":2,"contractor-access.txt":2}}
+  ],
+  "research_cases": [
+    {"id":"w01","question":"Compare encryption key rotation and archive key recovery","subquestions":["Tenant specific encryption key rotation","Encrypted archive recovery authorization"],"relevant_sources":[["encryption.txt","key-recovery.txt"],["key-recovery.txt"]]},
+    {"id":"w02","question":"Purchase order threshold and supplier invoice payment","relevant_sources":[["purchase-orders.txt","invoice-payment.txt"],["invoice-payment.txt","purchase-orders.txt"]]},
+    {"id":"w03","question":"Employee termination and contractor account expiration","relevant_sources":[["employee-offboarding.txt"],["contractor-access.txt"]]},
+    {"id":"w04","question":"Investigate backup retention and a missing policy","subquestions":["Archive backup snapshot retention","Interplanetary zoology permit"],"relevant_sources":[["backup-retention.txt","data-residency.txt"],[]]},
+    {"id":"w05","question":"How long before vendors receive their money?","relevant_sources":[["invoice-payment.txt"]]},
+    {"id":"w06","question":"What is the lunar aquarium policy?","relevant_sources":[[]]},
+    {"id":"w07","question":"Deadline for new employee information security training","relevant_sources":[["training-policy.txt"]]}
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "version": "0.6.0-rc1",
+  "artifact_sha256": "d2b765cb1656d0a7ebaf55b075c04d94b54eb3c9bfbd8b950e99917ae0f6365b",
+  "checks": {
+    "verified_archive_files": 25,
+    "tls_health": true,
+    "readiness": true,
+    "jwt_identity": true,
+    "local_key_disabled": true,
+    "ingested": true,
+    "cross_tenant_source_denied": true,
+    "search": true,
+    "research_and_citation": true,
+    "foreign_citation_denied": true,
+    "metrics_protected": true,
+    "metrics_available": true,
+    "online_encrypted_backup": true,
+    "post_snapshot_mutation": true,
+    "redacted_audit_export": true,
+    "authenticated_restore": true,
+    "restored_doctor": true,
+    "restart_ready": true,
+    "restored_citation_exact": true,
+    "rollback_excludes_later_record": true,
+    "restored_tenant_boundary": true
+  },
+  "control_failures": [],
+  "environment": "Local extracted release; ephemeral TLS certificate and synthetic JWT signing key; no public deployment"
+}

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enterprise RAG | Workspace</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header><strong>Enterprise RAG</strong><span>Knowledge workspace</span></header>
+  <main>
+    <section class="intro"><p class="eyebrow">Workspace</p><h1>Document library</h1><p>Ingest and inspect source documents in your tenant.</p></section>
+    <section class="panel" id="connection">
+      <h2>Connect to your workspace</h2>
+      <form id="connect"><label for="key">Access token or tenant API key</label><div class="row"><input id="key" type="password" required autocomplete="off"><button>Connect</button></div></form>
+    </section>
+    <section class="panel" id="registry" hidden>
+      <div class="row heading"><h2 id="tenant"></h2><button id="disconnect" class="secondary">Disconnect</button></div>
+      <form id="search"><label for="query">Search source evidence</label><div class="row search-row"><input id="query" maxlength="500" placeholder="Ask about your documents" required><select id="search-mode" aria-label="Retrieval mode"><option value="reranked">Reranked</option><option value="hybrid">Hybrid</option><option value="lexical">Lexical</option><option value="dense">Dense</option></select><button>Search</button></div></form>
+      <section id="search-results-panel" hidden><h3>Search results</h3><ol id="search-results"></ol></section>
+      <form id="research"><label for="question">Research question</label><textarea id="question" maxlength="500" required placeholder="Compare database backup and disaster recovery policies"></textarea><label for="subquestions" class="hint">Optional subquestions (one per line, up to four)</label><textarea id="subquestions" rows="2" maxlength="2000"></textarea><button>Run research</button></form>
+      <section id="research-results-panel" hidden><h3>Research findings</h3><p id="research-answer"></p><div id="research-findings"></div><details><summary>Execution trace</summary><ol id="research-trace"></ol></details></section>
+      <form id="upload"><label for="file">Upload source file</label><div class="row"><input id="file" type="file" accept=".txt,.md,.markdown" required><button>Ingest</button></div><p class="hint">UTF-8 text or Markdown, up to 1 MiB.</p></form>
+      <form id="add"><label for="title">New document record</label><div class="row"><input id="title" maxlength="200" required placeholder="Document title"><button>Add record</button></div></form>
+      <h3>Documents</h3><ul id="documents"></ul>
+      <div class="row"><button class="secondary" id="previous">Previous</button><button class="secondary" id="next">Next</button></div>
+    </section>
+    <section class="panel" id="source-panel" hidden><div class="row heading"><h2 id="source-title">Source</h2><button id="close-source" class="secondary">Close</button></div><pre id="source-text"></pre></section>
+    <p id="status" role="status" aria-live="polite"></p>
+  </main>
+</body>
+</html>

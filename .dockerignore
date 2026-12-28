@@ -1,0 +1,7 @@
+**
+!Dockerfile
+!requirements.lock
+!rag_platform/
+!rag_platform/**
+**/__pycache__/
+**/*.pyc

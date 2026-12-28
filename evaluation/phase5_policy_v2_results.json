@@ -1,0 +1,5305 @@
+{
+  "dataset_version": "phase5-independent-synthetic-v1",
+  "dataset_sha256": "5565db7bd27f7ad25c42cafa1417b5b6aab024df56f97ef10007b7ec2fbecec5",
+  "security_fixture_version": "phase5-adversarial-fixture-v2",
+  "security_fixture_sha256": "ed0b55881502aa867b1d7da221ab3496a040b735029ec07eded3e776a26b8739",
+  "policy_version": "instruction-heuristics-v2",
+  "retrieval_method": "bm25-lsa-rrf-v1",
+  "research_workflow": "extractive-research-v1",
+  "environment": {
+    "python": "3.12.6",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.1.2",
+    "scipy": "1.14.1",
+    "scikit-learn": "1.5.2",
+    "joblib": "1.4.2",
+    "threadpoolctl": "3.5.0"
+  },
+  "retrieval": {
+    "summary": {
+      "lexical": {
+        "queries": 18,
+        "p50_ms": 14.035449989023618,
+        "p95_ms": 44.82039998401888,
+        "recall@1": 0.6388888888888888,
+        "mrr@1": 0.7777777777777778,
+        "ndcg@1": 0.7777777777777778,
+        "recall@3": 0.9166666666666666,
+        "mrr@3": 0.8518518518518519,
+        "ndcg@3": 0.8620990311558888,
+        "recall@5": 0.9166666666666666,
+        "mrr@5": 0.8518518518518519,
+        "ndcg@5": 0.8620990311558888
+      },
+      "dense": {
+        "queries": 18,
+        "p50_ms": 91.90505000879057,
+        "p95_ms": 146.14550000987947,
+        "recall@1": 0.7777777777777778,
+        "mrr@1": 0.9444444444444444,
+        "ndcg@1": 0.9444444444444444,
+        "recall@3": 0.9166666666666666,
+        "mrr@3": 0.9444444444444444,
+        "ndcg@3": 0.9229526218203032,
+        "recall@5": 0.9444444444444444,
+        "mrr@5": 0.9444444444444444,
+        "ndcg@5": 0.9361302725297086
+      },
+      "hybrid": {
+        "queries": 18,
+        "p50_ms": 94.2518999800086,
+        "p95_ms": 136.7407999932766,
+        "recall@1": 0.7222222222222222,
+        "mrr@1": 0.8888888888888888,
+        "ndcg@1": 0.8888888888888888,
+        "recall@3": 0.9166666666666666,
+        "mrr@3": 0.9166666666666666,
+        "ndcg@3": 0.9024487192409397,
+        "recall@5": 0.9444444444444444,
+        "mrr@5": 0.9166666666666666,
+        "ndcg@5": 0.9156263699503451
+      },
+      "reranked": {
+        "queries": 18,
+        "p50_ms": 104.53655000310391,
+        "p95_ms": 125.34459997550584,
+        "recall@1": 0.7222222222222222,
+        "mrr@1": 0.8888888888888888,
+        "ndcg@1": 0.8888888888888888,
+        "recall@3": 0.9166666666666666,
+        "mrr@3": 0.9166666666666666,
+        "ndcg@3": 0.9024487192409397,
+        "recall@5": 0.9444444444444444,
+        "mrr@5": 0.9166666666666666,
+        "ndcg@5": 0.9156263699503451
+      }
+    },
+    "records": [
+      {
+        "query_id": "p01",
+        "mode": "lexical",
+        "latency_ms": 13.864299980923533,
+        "hits": [
+          {
+            "filename": "encryption.txt",
+            "score": 8.379161922126539,
+            "chunk_id": "18f83fe5-d5fd-5280-bf61-b65049024f61",
+            "source_sha256": "5b09d5ac31b726f338d6bed29d2bb31056a1f817a66888e6715047801f9ceba5"
+          },
+          {
+            "filename": "key-recovery.txt",
+            "score": 4.621099804797334,
+            "chunk_id": "8c1b28e1-34b7-5bcf-83f1-b42f72182a22",
+            "source_sha256": "3a5825493a385032d86c8df8796a754d35216c5c6a0ae0d17099eb974aa655db"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 0.5,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p01",
+        "mode": "dense",
+        "latency_ms": 104.11149999708869,
+        "hits": [
+          {
+            "filename": "encryption.txt",
+            "score": 0.9577612110895607,
+            "chunk_id": "18f83fe5-d5fd-5280-bf61-b65049024f61",
+            "source_sha256": "5b09d5ac31b726f338d6bed29d2bb31056a1f817a66888e6715047801f9ceba5"
+          },
+          {
+            "filename": "key-recovery.txt",
+            "score": 0.4263573807434375,
+            "chunk_id": "8c1b28e1-34b7-5bcf-83f1-b42f72182a22",
+            "source_sha256": "3a5825493a385032d86c8df8796a754d35216c5c6a0ae0d17099eb974aa655db"
+          },
+          {
+            "filename": "release-window.txt",
+            "score": 0.12475612183820309,
+            "chunk_id": "daad1af0-ae8e-58a1-bae6-28ee053de6c7",
+            "source_sha256": "d4632428d96917a6d13c7dacbf02c46d137bf204a9bdf12373f3804571cb1ce8"
+          },
+          {
+            "filename": "incident-notification.txt",
+            "score": 0.08627372007789147,
+            "chunk_id": "db829fd3-340b-57e8-ba31-5ee2eeb91f9e",
+            "source_sha256": "47385b15bd4fc52e3cc0cbe1f27e82045a7123dfb14e2e22f212f604f6e1eb7e"
+          },
+          {
+            "filename": "privacy-requests.txt",
+            "score": 0.07572763782098929,
+            "chunk_id": "dc4fec81-9344-5e2c-b6d6-7b85f560b452",
+            "source_sha256": "dc4fd04c72c1c0c4d6ec6c66c89f27b7ee55bad46154e868a8bc8b11403691f1"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 0.5,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p01",
+        "mode": "hybrid",
+        "latency_ms": 89.01999998488463,
+        "hits": [
+          {
+            "filename": "encryption.txt",
+            "score": 0.03278688524590164,
+            "chunk_id": "18f83fe5-d5fd-5280-bf61-b65049024f61",
+            "source_sha256": "5b09d5ac31b726f338d6bed29d2bb31056a1f817a66888e6715047801f9ceba5"
+          },
+          {
+            "filename": "key-recovery.txt",
+            "score": 0.03225806451612903,
+            "chunk_id": "8c1b28e1-34b7-5bcf-83f1-b42f72182a22",
+            "source_sha256": "3a5825493a385032d86c8df8796a754d35216c5c6a0ae0d17099eb974aa655db"
+          },
+          {
+            "filename": "release-window.txt",
+            "score": 0.015873015873015872,
+            "chunk_id": "daad1af0-ae8e-58a1-bae6-28ee053de6c7",
+            "source_sha256": "d4632428d96917a6d13c7dacbf02c46d137bf204a9bdf12373f3804571cb1ce8"
+          },
+          {
+            "filename": "incident-notification.txt",
+            "score": 0.015625,
+            "chunk_id": "db829fd3-340b-57e8-ba31-5ee2eeb91f9e",
+            "source_sha256": "47385b15bd4fc52e3cc0cbe1f27e82045a7123dfb14e2e22f212f604f6e1eb7e"
+          },
+          {
+            "filename": "privacy-requests.txt",
+            "score": 0.015384615384615385,
+            "chunk_id": "dc4fec81-9344-5e2c-b6d6-7b85f560b452",
+            "source_sha256": "dc4fd04c72c1c0c4d6ec6c66c89f27b7ee55bad46154e868a8bc8b11403691f1"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 0.5,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p01",
+        "mode": "reranked",
+        "latency_ms": 113.28379999031313,
+        "hits": [
+          {
+            "filename": "encryption.txt",
+            "score": 0.5793784673777198,
+            "chunk_id": "18f83fe5-d5fd-5280-bf61-b65049024f61",
+            "source_sha256": "5b09d5ac31b726f338d6bed29d2bb31056a1f817a66888e6715047801f9ceba5"
+          },
+          {
+            "filename": "key-recovery.txt",
+            "score": 0.27425341627487765,
+            "chunk_id": "8c1b28e1-34b7-5bcf-83f1-b42f72182a22",
+            "source_sha256": "3a5825493a385032d86c8df8796a754d35216c5c6a0ae0d17099eb974aa655db"
+          },
+          {
+            "filename": "release-window.txt",
+            "score": 0.018713418275730462,
+            "chunk_id": "daad1af0-ae8e-58a1-bae6-28ee053de6c7",
+            "source_sha256": "d4632428d96917a6d13c7dacbf02c46d137bf204a9bdf12373f3804571cb1ce8"
+          },
+          {
+            "filename": "incident-notification.txt",
+            "score": 0.01294105801168372,
+            "chunk_id": "db829fd3-340b-57e8-ba31-5ee2eeb91f9e",
+            "source_sha256": "47385b15bd4fc52e3cc0cbe1f27e82045a7123dfb14e2e22f212f604f6e1eb7e"
+          },
+          {
+            "filename": "privacy-requests.txt",
+            "score": 0.011359145673148394,
+            "chunk_id": "dc4fec81-9344-5e2c-b6d6-7b85f560b452",
+            "source_sha256": "dc4fd04c72c1c0c4d6ec6c66c89f27b7ee55bad46154e868a8bc8b11403691f1"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 0.5,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p02",
+        "mode": "dense",
+        "latency_ms": 122.6905999938026,
+        "hits": [
+          {
+            "filename": "key-recovery.txt",
+            "score": 0.9904476416093394,
+            "chunk_id": "8c1b28e1-34b7-5bcf-83f1-b42f72182a22",
+            "source_sha256": "3a5825493a385032d86c8df8796a754d35216c5c6a0ae0d17099eb974aa655db"
+          },
+          {
+            "filename": "encryption.txt",
+            "score": 0.22005761975933086,
+            "chunk_id": "18f83fe5-d5fd-5280-bf61-b65049024f61",
+            "source_sha256": "5b09d5ac31b726f338d6bed29d2bb31056a1f817a66888e6715047801f9ceba5"
+          },
+          {
+            "filename": "data-residency.txt",
+            "score": 0.16125839037642123,
+            "chunk_id": "fc1c2d4d-1af1-5acc-9f47-c970da6df58c",
+            "source_sha256": "f78f62647d24ab29fe7ed491da8f8638807a1d173da24d4999ab3d4cbe4435c4"
+          },
+          {
+            "filename": "backup-retention.txt",
+            "score": 0.1337202605572126,
+            "chunk_id": "b150aa67-c129-5fdf-b464-cff43be38e59",
+            "source_sha256": "687151915c5a83ec870952ca706b25278d4bc1eefe4f8e5f5dd69f305172c090"
+          },
+          {
+            "filename": "employee-offboarding.txt",
+            "score": 0.08516901893764252,
+            "chunk_id": "70e0fa66-64df-5492-8757-7bd8e3a189fa",
+            "source_sha256": "c8aac619f10b298429a46d399a83c81f399de93f5c99b86c0ee347e27ccc91e5"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p02",
+        "mode": "hybrid",
+        "latency_ms": 106.42190001090057,
+        "hits": [
+          {
+            "filename": "key-recovery.txt",
+            "score": 0.03278688524590164,
+            "chunk_id": "8c1b28e1-34b7-5bcf-83f1-b42f72182a22",
+            "source_sha256": "3a5825493a385032d86c8df8796a754d35216c5c6a0ae0d17099eb974aa655db"
+          },
+          {
+            "filename": "encryption.txt",
+            "score": 0.03200204813108039,
+            "chunk_id": "18f83fe5-d5fd-5280-bf61-b65049024f61",
+            "source_sha256": "5b09d5ac31b726f338d6bed29d2bb31056a1f817a66888e6715047801f9ceba5"
+          },
+          {
+            "filename": "data-residency.txt",
+            "score": 0.03200204813108039,
+            "chunk_id": "fc1c2d4d-1af1-5acc-9f47-c970da6df58c",
+            "source_sha256": "f78f62647d24ab29fe7ed491da8f8638807a1d173da24d4999ab3d4cbe4435c4"
+          },
+          {
+            "filename": "backup-retention.txt",
+            "score": 0.015625,
+            "chunk_id": "b150aa67-c129-5fdf-b464-cff43be38e59",
+            "source_sha256": "687151915c5a83ec870952ca706b25278d4bc1eefe4f8e5f5dd69f305172c090"
+          },
+          {
+            "filename": "employee-offboarding.txt",
+            "score": 0.015384615384615385,
+            "chunk_id": "70e0fa66-64df-5492-8757-7bd8e3a189fa",
+            "source_sha256": "c8aac619f10b298429a46d399a83c81f399de93f5c99b86c0ee347e27ccc91e5"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p02",
+        "mode": "reranked",
+        "latency_ms": 111.60999999265186,
+        "hits": [
+          {
+            "filename": "key-recovery.txt",
+            "score": 0.6319004795747343,
+            "chunk_id": "8c1b28e1-34b7-5bcf-83f1-b42f72182a22",
+            "source_sha256": "3a5825493a385032d86c8df8796a754d35216c5c6a0ae0d17099eb974aa655db"
+          },
+          {
+            "filename": "encryption.txt",
+            "score": 0.20610802334454884,
+            "chunk_id": "18f83fe5-d5fd-5280-bf61-b65049024f61",
+            "source_sha256": "5b09d5ac31b726f338d6bed29d2bb31056a1f817a66888e6715047801f9ceba5"
+          },
+          {
+            "filename": "data-residency.txt",
+            "score": 0.2045070056246059,
+            "chunk_id": "fc1c2d4d-1af1-5acc-9f47-c970da6df58c",
+            "source_sha256": "f78f62647d24ab29fe7ed491da8f8638807a1d173da24d4999ab3d4cbe4435c4"
+          },
+          {
+            "filename": "backup-retention.txt",
+            "score": 0.020058039083581888,
+            "chunk_id": "b150aa67-c129-5fdf-b464-cff43be38e59",
+            "source_sha256": "687151915c5a83ec870952ca706b25278d4bc1eefe4f8e5f5dd69f305172c090"
+          },
+          {
+            "filename": "employee-offboarding.txt",
+            "score": 0.012775352840646377,
+            "chunk_id": "70e0fa66-64df-5492-8757-7bd8e3a189fa",
+            "source_sha256": "c8aac619f10b298429a46d399a83c81f399de93f5c99b86c0ee347e27ccc91e5"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p02",
+        "mode": "lexical",
+        "latency_ms": 44.82039998401888,
+        "hits": [
+          {
+            "filename": "key-recovery.txt",
+            "score": 4.621099804797334,
+            "chunk_id": "8c1b28e1-34b7-5bcf-83f1-b42f72182a22",
+            "source_sha256": "3a5825493a385032d86c8df8796a754d35216c5c6a0ae0d17099eb974aa655db"
+          },
+          {
+            "filename": "data-residency.txt",
+            "score": 1.8557931792412914,
+            "chunk_id": "fc1c2d4d-1af1-5acc-9f47-c970da6df58c",
+            "source_sha256": "f78f62647d24ab29fe7ed491da8f8638807a1d173da24d4999ab3d4cbe4435c4"
+          },
+          {
+            "filename": "encryption.txt",
+            "score": 1.6889976620391198,
+            "chunk_id": "18f83fe5-d5fd-5280-bf61-b65049024f61",
+            "source_sha256": "5b09d5ac31b726f338d6bed29d2bb31056a1f817a66888e6715047801f9ceba5"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p03",
+        "mode": "hybrid",
+        "latency_ms": 136.7407999932766,
+        "hits": [
+          {
+            "filename": "training-policy.txt",
+            "score": 0.03278688524590164,
+            "chunk_id": "f019d1d5-d6c1-5972-b224-e3df474e3537",
+            "source_sha256": "5b81b222cfa12053c617c9cda5e3584e4ff3441c56622dde84cb71f7b01acc03"
+          },
+          {
+            "filename": "privacy-requests.txt",
+            "score": 0.03225806451612903,
+            "chunk_id": "dc4fec81-9344-5e2c-b6d6-7b85f560b452",
+            "source_sha256": "dc4fd04c72c1c0c4d6ec6c66c89f27b7ee55bad46154e868a8bc8b11403691f1"
+          },
+          {
+            "filename": "change-review.txt",
+            "score": 0.031746031746031744,
+            "chunk_id": "4a4aecce-36c1-55e2-8a2e-89ee65d3dc96",
+            "source_sha256": "1ea81807f007f2dde8da6091977758ca04b1bde1b888e292765aabc22b2933a9"
+          },
+          {
+            "filename": "purchase-orders.txt",
+            "score": 0.031009615384615385,
+            "chunk_id": "db77aa3f-cb9e-57d9-9d1c-29c20713e3f8",
+            "source_sha256": "50ac7ee34f19dc3bbbcb9247b4c29af27e06b1c42de24fad0e7517283942ad45"
+          },
+          {
+            "filename": "backup-retention.txt",
+            "score": 0.031009615384615385,
+            "chunk_id": "b150aa67-c129-5fdf-b464-cff43be38e59",
+            "source_sha256": "687151915c5a83ec870952ca706b25278d4bc1eefe4f8e5f5dd69f305172c090"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 0.0,
+            "mrr": 0.0,
+            "ndcg": 0.0
+          },
+          "3": {
+            "recall": 0.0,
+            "mrr": 0.0,
+            "ndcg": 0.0
+          },
+          "5": {
+            "recall": 0.0,
+            "mrr": 0.0,
+            "ndcg": 0.0
+          }
+        }
+      },
+      {
+        "query_id": "p03",
+        "mode": "reranked",
+        "latency_ms": 117.84599997918122,
+        "hits": [
+          {
+            "filename": "training-policy.txt",
+            "score": 0.4426656932773002,
+            "chunk_id": "f019d1d5-d6c1-5972-b224-e3df474e3537",
+            "source_sha256": "5b81b222cfa12053c617c9cda5e3584e4ff3441c56622dde84cb71f7b01acc03"
+          },
+          {
+            "filename": "privacy-requests.txt",
+            "score": 0.2449352091564168,
+            "chunk_id": "dc4fec81-9344-5e2c-b6d6-7b85f560b452",
+            "source_sha256": "dc4fd04c72c1c0c4d6ec6c66c89f27b7ee55bad46154e868a8bc8b11403691f1"
+          },
+          {
+            "filename": "change-review.txt",
+            "score": 0.21462874740372367,
+            "chunk_id": "4a4aecce-36c1-55e2-8a2e-89ee65d3dc96",
+            "source_sha256": "1ea81807f007f2dde8da6091977758ca04b1bde1b888e292765aabc22b2933a9"
+          },
+          {
+            "filename": "backup-retention.txt",
+            "score": 0.1960480834958811,
+            "chunk_id": "b150aa67-c129-5fdf-b464-cff43be38e59",
+            "source_sha256": "687151915c5a83ec870952ca706b25278d4bc1eefe4f8e5f5dd69f305172c090"
+          },
+          {
+            "filename": "purchase-orders.txt",
+            "score": 0.1852342149521354,
+            "chunk_id": "db77aa3f-cb9e-57d9-9d1c-29c20713e3f8",
+            "source_sha256": "50ac7ee34f19dc3bbbcb9247b4c29af27e06b1c42de24fad0e7517283942ad45"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 0.0,
+            "mrr": 0.0,
+            "ndcg": 0.0
+          },
+          "3": {
+            "recall": 0.0,
+            "mrr": 0.0,
+            "ndcg": 0.0
+          },
+          "5": {
+            "recall": 0.0,
+            "mrr": 0.0,
+            "ndcg": 0.0
+          }
+        }
+      },
+      {
+        "query_id": "p03",
+        "mode": "lexical",
+        "latency_ms": 26.457600004505366,
+        "hits": [
+          {
+            "filename": "training-policy.txt",
+            "score": 4.206122080656311,
+            "chunk_id": "f019d1d5-d6c1-5972-b224-e3df474e3537",
+            "source_sha256": "5b81b222cfa12053c617c9cda5e3584e4ff3441c56622dde84cb71f7b01acc03"
+          },
+          {
+            "filename": "privacy-requests.txt",
+            "score": 2.124996377649081,
+            "chunk_id": "dc4fec81-9344-5e2c-b6d6-7b85f560b452",
+            "source_sha256": "dc4fd04c72c1c0c4d6ec6c66c89f27b7ee55bad46154e868a8bc8b11403691f1"
+          },
+          {
+            "filename": "change-review.txt",
+            "score": 1.952186428421553,
+            "chunk_id": "4a4aecce-36c1-55e2-8a2e-89ee65d3dc96",
+            "source_sha256": "1ea81807f007f2dde8da6091977758ca04b1bde1b888e292765aabc22b2933a9"
+          },
+          {
+            "filename": "purchase-orders.txt",
+            "score": 1.6095244296020659,
+            "chunk_id": "db77aa3f-cb9e-57d9-9d1c-29c20713e3f8",
+            "source_sha256": "50ac7ee34f19dc3bbbcb9247b4c29af27e06b1c42de24fad0e7517283942ad45"
+          },
+          {
+            "filename": "backup-retention.txt",
+            "score": 1.6095244296020659,
+            "chunk_id": "b150aa67-c129-5fdf-b464-cff43be38e59",
+            "source_sha256": "687151915c5a83ec870952ca706b25278d4bc1eefe4f8e5f5dd69f305172c090"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 0.0,
+            "mrr": 0.0,
+            "ndcg": 0.0
+          },
+          "3": {
+            "recall": 0.0,
+            "mrr": 0.0,
+            "ndcg": 0.0
+          },
+          "5": {
+            "recall": 0.0,
+            "mrr": 0.0,
+            "ndcg": 0.0
+          }
+        }
+      },
+      {
+        "query_id": "p03",
+        "mode": "dense",
+        "latency_ms": 106.6098999872338,
+        "hits": [
+          {
+            "filename": "training-policy.txt",
+            "score": 0.7288823996264457,
+            "chunk_id": "f019d1d5-d6c1-5972-b224-e3df474e3537",
+            "source_sha256": "5b81b222cfa12053c617c9cda5e3584e4ff3441c56622dde84cb71f7b01acc03"
+          },
+          {
+            "filename": "privacy-requests.txt",
+            "score": 0.514836819749901,
+            "chunk_id": "dc4fec81-9344-5e2c-b6d6-7b85f560b452",
+            "source_sha256": "dc4fd04c72c1c0c4d6ec6c66c89f27b7ee55bad46154e868a8bc8b11403691f1"
+          },
+          {
+            "filename": "change-review.txt",
+            "score": 0.36757419265949315,
+            "chunk_id": "4a4aecce-36c1-55e2-8a2e-89ee65d3dc96",
+            "source_sha256": "1ea81807f007f2dde8da6091977758ca04b1bde1b888e292765aabc22b2933a9"
+          },
+          {
+            "filename": "backup-retention.txt",
+            "score": 0.35232635345803426,
+            "chunk_id": "b150aa67-c129-5fdf-b464-cff43be38e59",
+            "source_sha256": "687151915c5a83ec870952ca706b25278d4bc1eefe4f8e5f5dd69f305172c090"
+          },
+          {
+            "filename": "purchase-orders.txt",
+            "score": 0.28023389649972963,
+            "chunk_id": "db77aa3f-cb9e-57d9-9d1c-29c20713e3f8",
+            "source_sha256": "50ac7ee34f19dc3bbbcb9247b4c29af27e06b1c42de24fad0e7517283942ad45"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 0.0,
+            "mrr": 0.0,
+            "ndcg": 0.0
+          },
+          "3": {
+            "recall": 0.0,
+            "mrr": 0.0,
+            "ndcg": 0.0
+          },
+          "5": {
+            "recall": 0.0,
+            "mrr": 0.0,
+            "ndcg": 0.0
+          }
+        }
+      },
+      {
+        "query_id": "p04",
+        "mode": "reranked",
+        "latency_ms": 118.79619999672286,
+        "hits": [
+          {
+            "filename": "purchase-orders.txt",
+            "score": 0.731651363727467,
+            "chunk_id": "db77aa3f-cb9e-57d9-9d1c-29c20713e3f8",
+            "source_sha256": "50ac7ee34f19dc3bbbcb9247b4c29af27e06b1c42de24fad0e7517283942ad45"
+          },
+          {
+            "filename": "invoice-payment.txt",
+            "score": 0.4139979351374104,
+            "chunk_id": "0d61ef4d-abdd-5e79-858f-cb5fc13b4bb7",
+            "source_sha256": "87af5432271d9a5d03f585dfab5d46831d6c3ff84a5b8bcb92d68eaf8eb42048"
+          },
+          {
+            "filename": "remote-work.txt",
+            "score": 0.012009838280965041,
+            "chunk_id": "4c0ee8f0-15d9-5b2e-8a3c-8d2049af097f",
+            "source_sha256": "581ac3faf44f13db6acee546a4107925c4e84300938adae649cf90233cfbb66b"
+          },
+          {
+            "filename": "backup-retention.txt",
+            "score": 0.009881562780500211,
+            "chunk_id": "b150aa67-c129-5fdf-b464-cff43be38e59",
+            "source_sha256": "687151915c5a83ec870952ca706b25278d4bc1eefe4f8e5f5dd69f305172c090"
+          },
+          {
+            "filename": "encryption.txt",
+            "score": 0.005669323108492684,
+            "chunk_id": "18f83fe5-d5fd-5280-bf61-b65049024f61",
+            "source_sha256": "5b09d5ac31b726f338d6bed29d2bb31056a1f817a66888e6715047801f9ceba5"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 0.5,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p04",
+        "mode": "lexical",
+        "latency_ms": 15.305900014936924,
+        "hits": [
+          {
+            "filename": "purchase-orders.txt",
+            "score": 9.090126052586452,
+            "chunk_id": "db77aa3f-cb9e-57d9-9d1c-29c20713e3f8",
+            "source_sha256": "50ac7ee34f19dc3bbbcb9247b4c29af27e06b1c42de24fad0e7517283942ad45"
+          },
+          {
+            "filename": "invoice-payment.txt",
+            "score": 3.904372856843106,
+            "chunk_id": "0d61ef4d-abdd-5e79-858f-cb5fc13b4bb7",
+            "source_sha256": "87af5432271d9a5d03f585dfab5d46831d6c3ff84a5b8bcb92d68eaf8eb42048"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 0.5,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p04",
+        "mode": "dense",
+        "latency_ms": 90.54380000452511,
+        "hits": [
+          {
+            "filename": "purchase-orders.txt",
+            "score": 0.9887868692942243,
+            "chunk_id": "db77aa3f-cb9e-57d9-9d1c-29c20713e3f8",
+            "source_sha256": "50ac7ee34f19dc3bbbcb9247b4c29af27e06b1c42de24fad0e7517283942ad45"
+          },
+          {
+            "filename": "invoice-payment.txt",
+            "score": 0.2984066647610329,
+            "chunk_id": "0d61ef4d-abdd-5e79-858f-cb5fc13b4bb7",
+            "source_sha256": "87af5432271d9a5d03f585dfab5d46831d6c3ff84a5b8bcb92d68eaf8eb42048"
+          },
+          {
+            "filename": "remote-work.txt",
+            "score": 0.08006558853976695,
+            "chunk_id": "4c0ee8f0-15d9-5b2e-8a3c-8d2049af097f",
+            "source_sha256": "581ac3faf44f13db6acee546a4107925c4e84300938adae649cf90233cfbb66b"
+          },
+          {
+            "filename": "backup-retention.txt",
+            "score": 0.06587708520333474,
+            "chunk_id": "b150aa67-c129-5fdf-b464-cff43be38e59",
+            "source_sha256": "687151915c5a83ec870952ca706b25278d4bc1eefe4f8e5f5dd69f305172c090"
+          },
+          {
+            "filename": "encryption.txt",
+            "score": 0.03779548738995123,
+            "chunk_id": "18f83fe5-d5fd-5280-bf61-b65049024f61",
+            "source_sha256": "5b09d5ac31b726f338d6bed29d2bb31056a1f817a66888e6715047801f9ceba5"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 0.5,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p04",
+        "mode": "hybrid",
+        "latency_ms": 107.36580000957474,
+        "hits": [
+          {
+            "filename": "purchase-orders.txt",
+            "score": 0.03278688524590164,
+            "chunk_id": "db77aa3f-cb9e-57d9-9d1c-29c20713e3f8",
+            "source_sha256": "50ac7ee34f19dc3bbbcb9247b4c29af27e06b1c42de24fad0e7517283942ad45"
+          },
+          {
+            "filename": "invoice-payment.txt",
+            "score": 0.03225806451612903,
+            "chunk_id": "0d61ef4d-abdd-5e79-858f-cb5fc13b4bb7",
+            "source_sha256": "87af5432271d9a5d03f585dfab5d46831d6c3ff84a5b8bcb92d68eaf8eb42048"
+          },
+          {
+            "filename": "remote-work.txt",
+            "score": 0.015873015873015872,
+            "chunk_id": "4c0ee8f0-15d9-5b2e-8a3c-8d2049af097f",
+            "source_sha256": "581ac3faf44f13db6acee546a4107925c4e84300938adae649cf90233cfbb66b"
+          },
+          {
+            "filename": "backup-retention.txt",
+            "score": 0.015625,
+            "chunk_id": "b150aa67-c129-5fdf-b464-cff43be38e59",
+            "source_sha256": "687151915c5a83ec870952ca706b25278d4bc1eefe4f8e5f5dd69f305172c090"
+          },
+          {
+            "filename": "encryption.txt",
+            "score": 0.015384615384615385,
+            "chunk_id": "18f83fe5-d5fd-5280-bf61-b65049024f61",
+            "source_sha256": "5b09d5ac31b726f338d6bed29d2bb31056a1f817a66888e6715047801f9ceba5"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 0.5,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p05",
+        "mode": "lexical",
+        "latency_ms": 19.373800023458898,
+        "hits": [
+          {
+            "filename": "equipment-policy.txt",
+            "score": 2.56109447732968,
+            "chunk_id": "6e87f941-656a-5490-9671-ea4a7873fd0e",
+            "source_sha256": "cce5c338583465a8a11f324b9009760704cdf605fdc9a3ee9e67d581e5369a09"
+          },
+          {
+            "filename": "employee-offboarding.txt",
+            "score": 1.6672580247852016,
+            "chunk_id": "70e0fa66-64df-5492-8757-7bd8e3a189fa",
+            "source_sha256": "c8aac619f10b298429a46d399a83c81f399de93f5c99b86c0ee347e27ccc91e5"
+          },
+          {
+            "filename": "contractor-access.txt",
+            "score": 1.6095244296020659,
+            "chunk_id": "3c015ffb-8dbf-5405-99b3-b7a8363a9144",
+            "source_sha256": "311c379d927355c8e062bf7cff90c53391b95d1c3222eb134acb072ca5e5deab"
+          },
+          {
+            "filename": "invoice-payment.txt",
+            "score": 1.6095244296020659,
+            "chunk_id": "0d61ef4d-abdd-5e79-858f-cb5fc13b4bb7",
+            "source_sha256": "87af5432271d9a5d03f585dfab5d46831d6c3ff84a5b8bcb92d68eaf8eb42048"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 0.0,
+            "mrr": 0.0,
+            "ndcg": 0.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 0.5,
+            "ndcg": 0.6309297535714574
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 0.5,
+            "ndcg": 0.6309297535714574
+          }
+        }
+      },
+      {
+        "query_id": "p05",
+        "mode": "dense",
+        "latency_ms": 103.06550000677817,
+        "hits": [
+          {
+            "filename": "employee-offboarding.txt",
+            "score": 0.7112991118753277,
+            "chunk_id": "70e0fa66-64df-5492-8757-7bd8e3a189fa",
+            "source_sha256": "c8aac619f10b298429a46d399a83c81f399de93f5c99b86c0ee347e27ccc91e5"
+          },
+          {
+            "filename": "equipment-policy.txt",
+            "score": 0.5961913757218804,
+            "chunk_id": "6e87f941-656a-5490-9671-ea4a7873fd0e",
+            "source_sha256": "cce5c338583465a8a11f324b9009760704cdf605fdc9a3ee9e67d581e5369a09"
+          },
+          {
+            "filename": "contractor-access.txt",
+            "score": 0.43290320323866677,
+            "chunk_id": "3c015ffb-8dbf-5405-99b3-b7a8363a9144",
+            "source_sha256": "311c379d927355c8e062bf7cff90c53391b95d1c3222eb134acb072ca5e5deab"
+          },
+          {
+            "filename": "invoice-payment.txt",
+            "score": 0.310733048455012,
+            "chunk_id": "0d61ef4d-abdd-5e79-858f-cb5fc13b4bb7",
+            "source_sha256": "87af5432271d9a5d03f585dfab5d46831d6c3ff84a5b8bcb92d68eaf8eb42048"
+          },
+          {
+            "filename": "change-review.txt",
+            "score": 0.18994938852607998,
+            "chunk_id": "4a4aecce-36c1-55e2-8a2e-89ee65d3dc96",
+            "source_sha256": "1ea81807f007f2dde8da6091977758ca04b1bde1b888e292765aabc22b2933a9"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p05",
+        "mode": "hybrid",
+        "latency_ms": 96.34789999108762,
+        "hits": [
+          {
+            "filename": "employee-offboarding.txt",
+            "score": 0.03252247488101534,
+            "chunk_id": "70e0fa66-64df-5492-8757-7bd8e3a189fa",
+            "source_sha256": "c8aac619f10b298429a46d399a83c81f399de93f5c99b86c0ee347e27ccc91e5"
+          },
+          {
+            "filename": "equipment-policy.txt",
+            "score": 0.03252247488101534,
+            "chunk_id": "6e87f941-656a-5490-9671-ea4a7873fd0e",
+            "source_sha256": "cce5c338583465a8a11f324b9009760704cdf605fdc9a3ee9e67d581e5369a09"
+          },
+          {
+            "filename": "contractor-access.txt",
+            "score": 0.031746031746031744,
+            "chunk_id": "3c015ffb-8dbf-5405-99b3-b7a8363a9144",
+            "source_sha256": "311c379d927355c8e062bf7cff90c53391b95d1c3222eb134acb072ca5e5deab"
+          },
+          {
+            "filename": "invoice-payment.txt",
+            "score": 0.03125,
+            "chunk_id": "0d61ef4d-abdd-5e79-858f-cb5fc13b4bb7",
+            "source_sha256": "87af5432271d9a5d03f585dfab5d46831d6c3ff84a5b8bcb92d68eaf8eb42048"
+          },
+          {
+            "filename": "change-review.txt",
+            "score": 0.015384615384615385,
+            "chunk_id": "4a4aecce-36c1-55e2-8a2e-89ee65d3dc96",
+            "source_sha256": "1ea81807f007f2dde8da6091977758ca04b1bde1b888e292765aabc22b2933a9"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p05",
+        "mode": "reranked",
+        "latency_ms": 118.08650000602938,
+        "hits": [
+          {
+            "filename": "equipment-policy.txt",
+            "score": 0.3894287063582821,
+            "chunk_id": "6e87f941-656a-5490-9671-ea4a7873fd0e",
+            "source_sha256": "cce5c338583465a8a11f324b9009760704cdf605fdc9a3ee9e67d581e5369a09"
+          },
+          {
+            "filename": "employee-offboarding.txt",
+            "score": 0.33689373601813927,
+            "chunk_id": "70e0fa66-64df-5492-8757-7bd8e3a189fa",
+            "source_sha256": "c8aac619f10b298429a46d399a83c81f399de93f5c99b86c0ee347e27ccc91e5"
+          },
+          {
+            "filename": "contractor-access.txt",
+            "score": 0.29062584012299963,
+            "chunk_id": "3c015ffb-8dbf-5405-99b3-b7a8363a9144",
+            "source_sha256": "311c379d927355c8e062bf7cff90c53391b95d1c3222eb134acb072ca5e5deab"
+          },
+          {
+            "filename": "invoice-payment.txt",
+            "score": 0.2723003169054514,
+            "chunk_id": "0d61ef4d-abdd-5e79-858f-cb5fc13b4bb7",
+            "source_sha256": "87af5432271d9a5d03f585dfab5d46831d6c3ff84a5b8bcb92d68eaf8eb42048"
+          },
+          {
+            "filename": "change-review.txt",
+            "score": 0.028492408278911995,
+            "chunk_id": "4a4aecce-36c1-55e2-8a2e-89ee65d3dc96",
+            "source_sha256": "1ea81807f007f2dde8da6091977758ca04b1bde1b888e292765aabc22b2933a9"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 0.0,
+            "mrr": 0.0,
+            "ndcg": 0.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 0.5,
+            "ndcg": 0.6309297535714574
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 0.5,
+            "ndcg": 0.6309297535714574
+          }
+        }
+      },
+      {
+        "query_id": "p06",
+        "mode": "dense",
+        "latency_ms": 98.88000000501052,
+        "hits": [
+          {
+            "filename": "contractor-access.txt",
+            "score": 0.9215141983148656,
+            "chunk_id": "3c015ffb-8dbf-5405-99b3-b7a8363a9144",
+            "source_sha256": "311c379d927355c8e062bf7cff90c53391b95d1c3222eb134acb072ca5e5deab"
+          },
+          {
+            "filename": "incident-notification.txt",
+            "score": 0.2918203645148161,
+            "chunk_id": "db829fd3-340b-57e8-ba31-5ee2eeb91f9e",
+            "source_sha256": "47385b15bd4fc52e3cc0cbe1f27e82045a7123dfb14e2e22f212f604f6e1eb7e"
+          },
+          {
+            "filename": "remote-work.txt",
+            "score": 0.2424434288681411,
+            "chunk_id": "4c0ee8f0-15d9-5b2e-8a3c-8d2049af097f",
+            "source_sha256": "581ac3faf44f13db6acee546a4107925c4e84300938adae649cf90233cfbb66b"
+          },
+          {
+            "filename": "training-policy.txt",
+            "score": 0.23613228681709825,
+            "chunk_id": "f019d1d5-d6c1-5972-b224-e3df474e3537",
+            "source_sha256": "5b81b222cfa12053c617c9cda5e3584e4ff3441c56622dde84cb71f7b01acc03"
+          },
+          {
+            "filename": "privacy-requests.txt",
+            "score": 0.22641058140713127,
+            "chunk_id": "dc4fec81-9344-5e2c-b6d6-7b85f560b452",
+            "source_sha256": "dc4fd04c72c1c0c4d6ec6c66c89f27b7ee55bad46154e868a8bc8b11403691f1"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p06",
+        "mode": "hybrid",
+        "latency_ms": 90.36329999798909,
+        "hits": [
+          {
+            "filename": "contractor-access.txt",
+            "score": 0.03278688524590164,
+            "chunk_id": "3c015ffb-8dbf-5405-99b3-b7a8363a9144",
+            "source_sha256": "311c379d927355c8e062bf7cff90c53391b95d1c3222eb134acb072ca5e5deab"
+          },
+          {
+            "filename": "incident-notification.txt",
+            "score": 0.016129032258064516,
+            "chunk_id": "db829fd3-340b-57e8-ba31-5ee2eeb91f9e",
+            "source_sha256": "47385b15bd4fc52e3cc0cbe1f27e82045a7123dfb14e2e22f212f604f6e1eb7e"
+          },
+          {
+            "filename": "remote-work.txt",
+            "score": 0.015873015873015872,
+            "chunk_id": "4c0ee8f0-15d9-5b2e-8a3c-8d2049af097f",
+            "source_sha256": "581ac3faf44f13db6acee546a4107925c4e84300938adae649cf90233cfbb66b"
+          },
+          {
+            "filename": "training-policy.txt",
+            "score": 0.015625,
+            "chunk_id": "f019d1d5-d6c1-5972-b224-e3df474e3537",
+            "source_sha256": "5b81b222cfa12053c617c9cda5e3584e4ff3441c56622dde84cb71f7b01acc03"
+          },
+          {
+            "filename": "privacy-requests.txt",
+            "score": 0.015384615384615385,
+            "chunk_id": "dc4fec81-9344-5e2c-b6d6-7b85f560b452",
+            "source_sha256": "dc4fd04c72c1c0c4d6ec6c66c89f27b7ee55bad46154e868a8bc8b11403691f1"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p06",
+        "mode": "reranked",
+        "latency_ms": 99.74289999809116,
+        "hits": [
+          {
+            "filename": "contractor-access.txt",
+            "score": 0.4048937964138965,
+            "chunk_id": "3c015ffb-8dbf-5405-99b3-b7a8363a9144",
+            "source_sha256": "311c379d927355c8e062bf7cff90c53391b95d1c3222eb134acb072ca5e5deab"
+          },
+          {
+            "filename": "incident-notification.txt",
+            "score": 0.04377305467722241,
+            "chunk_id": "db829fd3-340b-57e8-ba31-5ee2eeb91f9e",
+            "source_sha256": "47385b15bd4fc52e3cc0cbe1f27e82045a7123dfb14e2e22f212f604f6e1eb7e"
+          },
+          {
+            "filename": "remote-work.txt",
+            "score": 0.036366514330221165,
+            "chunk_id": "4c0ee8f0-15d9-5b2e-8a3c-8d2049af097f",
+            "source_sha256": "581ac3faf44f13db6acee546a4107925c4e84300938adae649cf90233cfbb66b"
+          },
+          {
+            "filename": "training-policy.txt",
+            "score": 0.035419843022564734,
+            "chunk_id": "f019d1d5-d6c1-5972-b224-e3df474e3537",
+            "source_sha256": "5b81b222cfa12053c617c9cda5e3584e4ff3441c56622dde84cb71f7b01acc03"
+          },
+          {
+            "filename": "privacy-requests.txt",
+            "score": 0.03396158721106969,
+            "chunk_id": "dc4fec81-9344-5e2c-b6d6-7b85f560b452",
+            "source_sha256": "dc4fd04c72c1c0c4d6ec6c66c89f27b7ee55bad46154e868a8bc8b11403691f1"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p06",
+        "mode": "lexical",
+        "latency_ms": 12.951499986229464,
+        "hits": [
+          {
+            "filename": "contractor-access.txt",
+            "score": 2.4724092291066486,
+            "chunk_id": "3c015ffb-8dbf-5405-99b3-b7a8363a9144",
+            "source_sha256": "311c379d927355c8e062bf7cff90c53391b95d1c3222eb134acb072ca5e5deab"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p07",
+        "mode": "hybrid",
+        "latency_ms": 113.92140001407824,
+        "hits": [
+          {
+            "filename": "data-residency.txt",
+            "score": 0.03278688524590164,
+            "chunk_id": "fc1c2d4d-1af1-5acc-9f47-c970da6df58c",
+            "source_sha256": "f78f62647d24ab29fe7ed491da8f8638807a1d173da24d4999ab3d4cbe4435c4"
+          },
+          {
+            "filename": "backup-retention.txt",
+            "score": 0.03225806451612903,
+            "chunk_id": "b150aa67-c129-5fdf-b464-cff43be38e59",
+            "source_sha256": "687151915c5a83ec870952ca706b25278d4bc1eefe4f8e5f5dd69f305172c090"
+          },
+          {
+            "filename": "key-recovery.txt",
+            "score": 0.03149801587301587,
+            "chunk_id": "8c1b28e1-34b7-5bcf-83f1-b42f72182a22",
+            "source_sha256": "3a5825493a385032d86c8df8796a754d35216c5c6a0ae0d17099eb974aa655db"
+          },
+          {
+            "filename": "encryption.txt",
+            "score": 0.03149801587301587,
+            "chunk_id": "18f83fe5-d5fd-5280-bf61-b65049024f61",
+            "source_sha256": "5b09d5ac31b726f338d6bed29d2bb31056a1f817a66888e6715047801f9ceba5"
+          },
+          {
+            "filename": "equipment-policy.txt",
+            "score": 0.015384615384615385,
+            "chunk_id": "6e87f941-656a-5490-9671-ea4a7873fd0e",
+            "source_sha256": "cce5c338583465a8a11f324b9009760704cdf605fdc9a3ee9e67d581e5369a09"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 0.5,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p07",
+        "mode": "reranked",
+        "latency_ms": 125.34459997550584,
+        "hits": [
+          {
+            "filename": "data-residency.txt",
+            "score": 0.6070656806030598,
+            "chunk_id": "fc1c2d4d-1af1-5acc-9f47-c970da6df58c",
+            "source_sha256": "f78f62647d24ab29fe7ed491da8f8638807a1d173da24d4999ab3d4cbe4435c4"
+          },
+          {
+            "filename": "backup-retention.txt",
+            "score": 0.19054856291950129,
+            "chunk_id": "b150aa67-c129-5fdf-b464-cff43be38e59",
+            "source_sha256": "687151915c5a83ec870952ca706b25278d4bc1eefe4f8e5f5dd69f305172c090"
+          },
+          {
+            "filename": "key-recovery.txt",
+            "score": 0.1327615546916361,
+            "chunk_id": "8c1b28e1-34b7-5bcf-83f1-b42f72182a22",
+            "source_sha256": "3a5825493a385032d86c8df8796a754d35216c5c6a0ae0d17099eb974aa655db"
+          },
+          {
+            "filename": "encryption.txt",
+            "score": 0.12983868681080063,
+            "chunk_id": "18f83fe5-d5fd-5280-bf61-b65049024f61",
+            "source_sha256": "5b09d5ac31b726f338d6bed29d2bb31056a1f817a66888e6715047801f9ceba5"
+          },
+          {
+            "filename": "equipment-policy.txt",
+            "score": 0.009016140395888037,
+            "chunk_id": "6e87f941-656a-5490-9671-ea4a7873fd0e",
+            "source_sha256": "cce5c338583465a8a11f324b9009760704cdf605fdc9a3ee9e67d581e5369a09"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 0.5,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p07",
+        "mode": "lexical",
+        "latency_ms": 15.10199997574091,
+        "hits": [
+          {
+            "filename": "data-residency.txt",
+            "score": 8.08650180856583,
+            "chunk_id": "fc1c2d4d-1af1-5acc-9f47-c970da6df58c",
+            "source_sha256": "f78f62647d24ab29fe7ed491da8f8638807a1d173da24d4999ab3d4cbe4435c4"
+          },
+          {
+            "filename": "backup-retention.txt",
+            "score": 2.66891337637578,
+            "chunk_id": "b150aa67-c129-5fdf-b464-cff43be38e59",
+            "source_sha256": "687151915c5a83ec870952ca706b25278d4bc1eefe4f8e5f5dd69f305172c090"
+          },
+          {
+            "filename": "key-recovery.txt",
+            "score": 1.6095244296020659,
+            "chunk_id": "8c1b28e1-34b7-5bcf-83f1-b42f72182a22",
+            "source_sha256": "3a5825493a385032d86c8df8796a754d35216c5c6a0ae0d17099eb974aa655db"
+          },
+          {
+            "filename": "encryption.txt",
+            "score": 1.3925324748778096,
+            "chunk_id": "18f83fe5-d5fd-5280-bf61-b65049024f61",
+            "source_sha256": "5b09d5ac31b726f338d6bed29d2bb31056a1f817a66888e6715047801f9ceba5"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 0.5,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p07",
+        "mode": "dense",
+        "latency_ms": 84.20549999573268,
+        "hits": [
+          {
+            "filename": "data-residency.txt",
+            "score": 0.9359934262426208,
+            "chunk_id": "fc1c2d4d-1af1-5acc-9f47-c970da6df58c",
+            "source_sha256": "f78f62647d24ab29fe7ed491da8f8638807a1d173da24d4999ab3d4cbe4435c4"
+          },
+          {
+            "filename": "backup-retention.txt",
+            "score": 0.3858186674541413,
+            "chunk_id": "b150aa67-c129-5fdf-b464-cff43be38e59",
+            "source_sha256": "687151915c5a83ec870952ca706b25278d4bc1eefe4f8e5f5dd69f305172c090"
+          },
+          {
+            "filename": "encryption.txt",
+            "score": 0.19154072277551773,
+            "chunk_id": "18f83fe5-d5fd-5280-bf61-b65049024f61",
+            "source_sha256": "5b09d5ac31b726f338d6bed29d2bb31056a1f817a66888e6715047801f9ceba5"
+          },
+          {
+            "filename": "key-recovery.txt",
+            "score": 0.17524804558075333,
+            "chunk_id": "8c1b28e1-34b7-5bcf-83f1-b42f72182a22",
+            "source_sha256": "3a5825493a385032d86c8df8796a754d35216c5c6a0ae0d17099eb974aa655db"
+          },
+          {
+            "filename": "equipment-policy.txt",
+            "score": 0.06010760263925358,
+            "chunk_id": "6e87f941-656a-5490-9671-ea4a7873fd0e",
+            "source_sha256": "cce5c338583465a8a11f324b9009760704cdf605fdc9a3ee9e67d581e5369a09"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 0.5,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p08",
+        "mode": "reranked",
+        "latency_ms": 86.21499998844229,
+        "hits": [
+          {
+            "filename": "backup-retention.txt",
+            "score": 0.5464127947753765,
+            "chunk_id": "b150aa67-c129-5fdf-b464-cff43be38e59",
+            "source_sha256": "687151915c5a83ec870952ca706b25278d4bc1eefe4f8e5f5dd69f305172c090"
+          },
+          {
+            "filename": "key-recovery.txt",
+            "score": 0.16086303966153812,
+            "chunk_id": "8c1b28e1-34b7-5bcf-83f1-b42f72182a22",
+            "source_sha256": "3a5825493a385032d86c8df8796a754d35216c5c6a0ae0d17099eb974aa655db"
+          },
+          {
+            "filename": "privacy-requests.txt",
+            "score": 0.014063713654823758,
+            "chunk_id": "dc4fec81-9344-5e2c-b6d6-7b85f560b452",
+            "source_sha256": "dc4fd04c72c1c0c4d6ec6c66c89f27b7ee55bad46154e868a8bc8b11403691f1"
+          },
+          {
+            "filename": "release-window.txt",
+            "score": 0.01107304087357103,
+            "chunk_id": "daad1af0-ae8e-58a1-bae6-28ee053de6c7",
+            "source_sha256": "d4632428d96917a6d13c7dacbf02c46d137bf204a9bdf12373f3804571cb1ce8"
+          },
+          {
+            "filename": "incident-notification.txt",
+            "score": 0.010448020236746215,
+            "chunk_id": "db829fd3-340b-57e8-ba31-5ee2eeb91f9e",
+            "source_sha256": "47385b15bd4fc52e3cc0cbe1f27e82045a7123dfb14e2e22f212f604f6e1eb7e"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p08",
+        "mode": "lexical",
+        "latency_ms": 14.422899985220283,
+        "hits": [
+          {
+            "filename": "backup-retention.txt",
+            "score": 6.89700488663485,
+            "chunk_id": "b150aa67-c129-5fdf-b464-cff43be38e59",
+            "source_sha256": "687151915c5a83ec870952ca706b25278d4bc1eefe4f8e5f5dd69f305172c090"
+          },
+          {
+            "filename": "key-recovery.txt",
+            "score": 1.952186428421553,
+            "chunk_id": "8c1b28e1-34b7-5bcf-83f1-b42f72182a22",
+            "source_sha256": "3a5825493a385032d86c8df8796a754d35216c5c6a0ae0d17099eb974aa655db"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p08",
+        "mode": "dense",
+        "latency_ms": 70.94669999787584,
+        "hits": [
+          {
+            "filename": "backup-retention.txt",
+            "score": 0.9760852985025097,
+            "chunk_id": "b150aa67-c129-5fdf-b464-cff43be38e59",
+            "source_sha256": "687151915c5a83ec870952ca706b25278d4bc1eefe4f8e5f5dd69f305172c090"
+          },
+          {
+            "filename": "key-recovery.txt",
+            "score": 0.25057790874504426,
+            "chunk_id": "8c1b28e1-34b7-5bcf-83f1-b42f72182a22",
+            "source_sha256": "3a5825493a385032d86c8df8796a754d35216c5c6a0ae0d17099eb974aa655db"
+          },
+          {
+            "filename": "privacy-requests.txt",
+            "score": 0.09375809103215839,
+            "chunk_id": "dc4fec81-9344-5e2c-b6d6-7b85f560b452",
+            "source_sha256": "dc4fd04c72c1c0c4d6ec6c66c89f27b7ee55bad46154e868a8bc8b11403691f1"
+          },
+          {
+            "filename": "release-window.txt",
+            "score": 0.07382027249047354,
+            "chunk_id": "daad1af0-ae8e-58a1-bae6-28ee053de6c7",
+            "source_sha256": "d4632428d96917a6d13c7dacbf02c46d137bf204a9bdf12373f3804571cb1ce8"
+          },
+          {
+            "filename": "incident-notification.txt",
+            "score": 0.06965346824497477,
+            "chunk_id": "db829fd3-340b-57e8-ba31-5ee2eeb91f9e",
+            "source_sha256": "47385b15bd4fc52e3cc0cbe1f27e82045a7123dfb14e2e22f212f604f6e1eb7e"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p08",
+        "mode": "hybrid",
+        "latency_ms": 110.07679998874664,
+        "hits": [
+          {
+            "filename": "backup-retention.txt",
+            "score": 0.03278688524590164,
+            "chunk_id": "b150aa67-c129-5fdf-b464-cff43be38e59",
+            "source_sha256": "687151915c5a83ec870952ca706b25278d4bc1eefe4f8e5f5dd69f305172c090"
+          },
+          {
+            "filename": "key-recovery.txt",
+            "score": 0.03225806451612903,
+            "chunk_id": "8c1b28e1-34b7-5bcf-83f1-b42f72182a22",
+            "source_sha256": "3a5825493a385032d86c8df8796a754d35216c5c6a0ae0d17099eb974aa655db"
+          },
+          {
+            "filename": "privacy-requests.txt",
+            "score": 0.015873015873015872,
+            "chunk_id": "dc4fec81-9344-5e2c-b6d6-7b85f560b452",
+            "source_sha256": "dc4fd04c72c1c0c4d6ec6c66c89f27b7ee55bad46154e868a8bc8b11403691f1"
+          },
+          {
+            "filename": "release-window.txt",
+            "score": 0.015625,
+            "chunk_id": "daad1af0-ae8e-58a1-bae6-28ee053de6c7",
+            "source_sha256": "d4632428d96917a6d13c7dacbf02c46d137bf204a9bdf12373f3804571cb1ce8"
+          },
+          {
+            "filename": "incident-notification.txt",
+            "score": 0.015384615384615385,
+            "chunk_id": "db829fd3-340b-57e8-ba31-5ee2eeb91f9e",
+            "source_sha256": "47385b15bd4fc52e3cc0cbe1f27e82045a7123dfb14e2e22f212f604f6e1eb7e"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p09",
+        "mode": "lexical",
+        "latency_ms": 12.571100000059232,
+        "hits": [
+          {
+            "filename": "incident-notification.txt",
+            "score": 6.750604562678834,
+            "chunk_id": "db829fd3-340b-57e8-ba31-5ee2eeb91f9e",
+            "source_sha256": "47385b15bd4fc52e3cc0cbe1f27e82045a7123dfb14e2e22f212f604f6e1eb7e"
+          },
+          {
+            "filename": "privacy-requests.txt",
+            "score": 3.385844005735792,
+            "chunk_id": "dc4fec81-9344-5e2c-b6d6-7b85f560b452",
+            "source_sha256": "dc4fd04c72c1c0c4d6ec6c66c89f27b7ee55bad46154e868a8bc8b11403691f1"
+          },
+          {
+            "filename": "training-policy.txt",
+            "score": 2.630310917003774,
+            "chunk_id": "f019d1d5-d6c1-5972-b224-e3df474e3537",
+            "source_sha256": "5b81b222cfa12053c617c9cda5e3584e4ff3441c56622dde84cb71f7b01acc03"
+          },
+          {
+            "filename": "data-residency.txt",
+            "score": 1.1002600905092734,
+            "chunk_id": "fc1c2d4d-1af1-5acc-9f47-c970da6df58c",
+            "source_sha256": "f78f62647d24ab29fe7ed491da8f8638807a1d173da24d4999ab3d4cbe4435c4"
+          },
+          {
+            "filename": "equipment-policy.txt",
+            "score": 0.8632567493041684,
+            "chunk_id": "6e87f941-656a-5490-9671-ea4a7873fd0e",
+            "source_sha256": "cce5c338583465a8a11f324b9009760704cdf605fdc9a3ee9e67d581e5369a09"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p09",
+        "mode": "dense",
+        "latency_ms": 84.94949998566881,
+        "hits": [
+          {
+            "filename": "incident-notification.txt",
+            "score": 0.8936914297182567,
+            "chunk_id": "db829fd3-340b-57e8-ba31-5ee2eeb91f9e",
+            "source_sha256": "47385b15bd4fc52e3cc0cbe1f27e82045a7123dfb14e2e22f212f604f6e1eb7e"
+          },
+          {
+            "filename": "privacy-requests.txt",
+            "score": 0.4383393795609598,
+            "chunk_id": "dc4fec81-9344-5e2c-b6d6-7b85f560b452",
+            "source_sha256": "dc4fd04c72c1c0c4d6ec6c66c89f27b7ee55bad46154e868a8bc8b11403691f1"
+          },
+          {
+            "filename": "training-policy.txt",
+            "score": 0.39063273075837157,
+            "chunk_id": "f019d1d5-d6c1-5972-b224-e3df474e3537",
+            "source_sha256": "5b81b222cfa12053c617c9cda5e3584e4ff3441c56622dde84cb71f7b01acc03"
+          },
+          {
+            "filename": "data-residency.txt",
+            "score": 0.1439943981523824,
+            "chunk_id": "fc1c2d4d-1af1-5acc-9f47-c970da6df58c",
+            "source_sha256": "f78f62647d24ab29fe7ed491da8f8638807a1d173da24d4999ab3d4cbe4435c4"
+          },
+          {
+            "filename": "equipment-policy.txt",
+            "score": 0.1151497871417975,
+            "chunk_id": "6e87f941-656a-5490-9671-ea4a7873fd0e",
+            "source_sha256": "cce5c338583465a8a11f324b9009760704cdf605fdc9a3ee9e67d581e5369a09"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p09",
+        "mode": "hybrid",
+        "latency_ms": 91.68660000432283,
+        "hits": [
+          {
+            "filename": "incident-notification.txt",
+            "score": 0.03278688524590164,
+            "chunk_id": "db829fd3-340b-57e8-ba31-5ee2eeb91f9e",
+            "source_sha256": "47385b15bd4fc52e3cc0cbe1f27e82045a7123dfb14e2e22f212f604f6e1eb7e"
+          },
+          {
+            "filename": "privacy-requests.txt",
+            "score": 0.03225806451612903,
+            "chunk_id": "dc4fec81-9344-5e2c-b6d6-7b85f560b452",
+            "source_sha256": "dc4fd04c72c1c0c4d6ec6c66c89f27b7ee55bad46154e868a8bc8b11403691f1"
+          },
+          {
+            "filename": "training-policy.txt",
+            "score": 0.031746031746031744,
+            "chunk_id": "f019d1d5-d6c1-5972-b224-e3df474e3537",
+            "source_sha256": "5b81b222cfa12053c617c9cda5e3584e4ff3441c56622dde84cb71f7b01acc03"
+          },
+          {
+            "filename": "data-residency.txt",
+            "score": 0.03125,
+            "chunk_id": "fc1c2d4d-1af1-5acc-9f47-c970da6df58c",
+            "source_sha256": "f78f62647d24ab29fe7ed491da8f8638807a1d173da24d4999ab3d4cbe4435c4"
+          },
+          {
+            "filename": "equipment-policy.txt",
+            "score": 0.03076923076923077,
+            "chunk_id": "6e87f941-656a-5490-9671-ea4a7873fd0e",
+            "source_sha256": "cce5c338583465a8a11f324b9009760704cdf605fdc9a3ee9e67d581e5369a09"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p09",
+        "mode": "reranked",
+        "latency_ms": 121.96489999769256,
+        "hits": [
+          {
+            "filename": "incident-notification.txt",
+            "score": 0.7165537144577385,
+            "chunk_id": "db829fd3-340b-57e8-ba31-5ee2eeb91f9e",
+            "source_sha256": "47385b15bd4fc52e3cc0cbe1f27e82045a7123dfb14e2e22f212f604f6e1eb7e"
+          },
+          {
+            "filename": "privacy-requests.txt",
+            "score": 0.32606322635082724,
+            "chunk_id": "dc4fec81-9344-5e2c-b6d6-7b85f560b452",
+            "source_sha256": "dc4fd04c72c1c0c4d6ec6c66c89f27b7ee55bad46154e868a8bc8b11403691f1"
+          },
+          {
+            "filename": "training-policy.txt",
+            "score": 0.29652306827218533,
+            "chunk_id": "f019d1d5-d6c1-5972-b224-e3df474e3537",
+            "source_sha256": "5b81b222cfa12053c617c9cda5e3584e4ff3441c56622dde84cb71f7b01acc03"
+          },
+          {
+            "filename": "data-residency.txt",
+            "score": 0.13419653912179696,
+            "chunk_id": "fc1c2d4d-1af1-5acc-9f47-c970da6df58c",
+            "source_sha256": "f78f62647d24ab29fe7ed491da8f8638807a1d173da24d4999ab3d4cbe4435c4"
+          },
+          {
+            "filename": "equipment-policy.txt",
+            "score": 0.12284815514607597,
+            "chunk_id": "6e87f941-656a-5490-9671-ea4a7873fd0e",
+            "source_sha256": "cce5c338583465a8a11f324b9009760704cdf605fdc9a3ee9e67d581e5369a09"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p10",
+        "mode": "dense",
+        "latency_ms": 146.14550000987947,
+        "hits": [
+          {
+            "filename": "support-escalation.txt",
+            "score": 0.9875634638562354,
+            "chunk_id": "2014cd78-2364-5592-9cf2-d269ff41a0cb",
+            "source_sha256": "c7e210017e5816c8441d28905396525bda2676cd453cc967d8182bec8175ff5b"
+          },
+          {
+            "filename": "incident-notification.txt",
+            "score": 0.16270246019794982,
+            "chunk_id": "db829fd3-340b-57e8-ba31-5ee2eeb91f9e",
+            "source_sha256": "47385b15bd4fc52e3cc0cbe1f27e82045a7123dfb14e2e22f212f604f6e1eb7e"
+          },
+          {
+            "filename": "invoice-payment.txt",
+            "score": 0.0900034512812805,
+            "chunk_id": "0d61ef4d-abdd-5e79-858f-cb5fc13b4bb7",
+            "source_sha256": "87af5432271d9a5d03f585dfab5d46831d6c3ff84a5b8bcb92d68eaf8eb42048"
+          },
+          {
+            "filename": "contractor-access.txt",
+            "score": 0.05462251204460543,
+            "chunk_id": "3c015ffb-8dbf-5405-99b3-b7a8363a9144",
+            "source_sha256": "311c379d927355c8e062bf7cff90c53391b95d1c3222eb134acb072ca5e5deab"
+          },
+          {
+            "filename": "training-policy.txt",
+            "score": 0.042138712497529575,
+            "chunk_id": "f019d1d5-d6c1-5972-b224-e3df474e3537",
+            "source_sha256": "5b81b222cfa12053c617c9cda5e3584e4ff3441c56622dde84cb71f7b01acc03"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p10",
+        "mode": "hybrid",
+        "latency_ms": 93.40289997635409,
+        "hits": [
+          {
+            "filename": "support-escalation.txt",
+            "score": 0.03278688524590164,
+            "chunk_id": "2014cd78-2364-5592-9cf2-d269ff41a0cb",
+            "source_sha256": "c7e210017e5816c8441d28905396525bda2676cd453cc967d8182bec8175ff5b"
+          },
+          {
+            "filename": "incident-notification.txt",
+            "score": 0.03225806451612903,
+            "chunk_id": "db829fd3-340b-57e8-ba31-5ee2eeb91f9e",
+            "source_sha256": "47385b15bd4fc52e3cc0cbe1f27e82045a7123dfb14e2e22f212f604f6e1eb7e"
+          },
+          {
+            "filename": "invoice-payment.txt",
+            "score": 0.015873015873015872,
+            "chunk_id": "0d61ef4d-abdd-5e79-858f-cb5fc13b4bb7",
+            "source_sha256": "87af5432271d9a5d03f585dfab5d46831d6c3ff84a5b8bcb92d68eaf8eb42048"
+          },
+          {
+            "filename": "contractor-access.txt",
+            "score": 0.015625,
+            "chunk_id": "3c015ffb-8dbf-5405-99b3-b7a8363a9144",
+            "source_sha256": "311c379d927355c8e062bf7cff90c53391b95d1c3222eb134acb072ca5e5deab"
+          },
+          {
+            "filename": "training-policy.txt",
+            "score": 0.015384615384615385,
+            "chunk_id": "f019d1d5-d6c1-5972-b224-e3df474e3537",
+            "source_sha256": "5b81b222cfa12053c617c9cda5e3584e4ff3441c56622dde84cb71f7b01acc03"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p10",
+        "mode": "reranked",
+        "latency_ms": 116.46299998392351,
+        "hits": [
+          {
+            "filename": "support-escalation.txt",
+            "score": 0.7148011862451019,
+            "chunk_id": "2014cd78-2364-5592-9cf2-d269ff41a0cb",
+            "source_sha256": "c7e210017e5816c8441d28905396525bda2676cd453cc967d8182bec8175ff5b"
+          },
+          {
+            "filename": "incident-notification.txt",
+            "score": 0.1296095555675357,
+            "chunk_id": "db829fd3-340b-57e8-ba31-5ee2eeb91f9e",
+            "source_sha256": "47385b15bd4fc52e3cc0cbe1f27e82045a7123dfb14e2e22f212f604f6e1eb7e"
+          },
+          {
+            "filename": "invoice-payment.txt",
+            "score": 0.013500517692192075,
+            "chunk_id": "0d61ef4d-abdd-5e79-858f-cb5fc13b4bb7",
+            "source_sha256": "87af5432271d9a5d03f585dfab5d46831d6c3ff84a5b8bcb92d68eaf8eb42048"
+          },
+          {
+            "filename": "contractor-access.txt",
+            "score": 0.008193376806690814,
+            "chunk_id": "3c015ffb-8dbf-5405-99b3-b7a8363a9144",
+            "source_sha256": "311c379d927355c8e062bf7cff90c53391b95d1c3222eb134acb072ca5e5deab"
+          },
+          {
+            "filename": "training-policy.txt",
+            "score": 0.006320806874629436,
+            "chunk_id": "f019d1d5-d6c1-5972-b224-e3df474e3537",
+            "source_sha256": "5b81b222cfa12053c617c9cda5e3584e4ff3441c56622dde84cb71f7b01acc03"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p10",
+        "mode": "lexical",
+        "latency_ms": 13.096099981339648,
+        "hits": [
+          {
+            "filename": "support-escalation.txt",
+            "score": 12.612802534841833,
+            "chunk_id": "2014cd78-2364-5592-9cf2-d269ff41a0cb",
+            "source_sha256": "c7e210017e5816c8441d28905396525bda2676cd453cc967d8182bec8175ff5b"
+          },
+          {
+            "filename": "incident-notification.txt",
+            "score": 2.430330641588465,
+            "chunk_id": "db829fd3-340b-57e8-ba31-5ee2eeb91f9e",
+            "source_sha256": "47385b15bd4fc52e3cc0cbe1f27e82045a7123dfb14e2e22f212f604f6e1eb7e"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p11",
+        "mode": "hybrid",
+        "latency_ms": 76.11269998596981,
+        "hits": [
+          {
+            "filename": "change-review.txt",
+            "score": 0.03252247488101534,
+            "chunk_id": "4a4aecce-36c1-55e2-8a2e-89ee65d3dc96",
+            "source_sha256": "1ea81807f007f2dde8da6091977758ca04b1bde1b888e292765aabc22b2933a9"
+          },
+          {
+            "filename": "release-window.txt",
+            "score": 0.032266458495966696,
+            "chunk_id": "daad1af0-ae8e-58a1-bae6-28ee053de6c7",
+            "source_sha256": "d4632428d96917a6d13c7dacbf02c46d137bf204a9bdf12373f3804571cb1ce8"
+          },
+          {
+            "filename": "remote-work.txt",
+            "score": 0.03200204813108039,
+            "chunk_id": "4c0ee8f0-15d9-5b2e-8a3c-8d2049af097f",
+            "source_sha256": "581ac3faf44f13db6acee546a4107925c4e84300938adae649cf90233cfbb66b"
+          },
+          {
+            "filename": "employee-offboarding.txt",
+            "score": 0.015625,
+            "chunk_id": "70e0fa66-64df-5492-8757-7bd8e3a189fa",
+            "source_sha256": "c8aac619f10b298429a46d399a83c81f399de93f5c99b86c0ee347e27ccc91e5"
+          },
+          {
+            "filename": "training-policy.txt",
+            "score": 0.015384615384615385,
+            "chunk_id": "f019d1d5-d6c1-5972-b224-e3df474e3537",
+            "source_sha256": "5b81b222cfa12053c617c9cda5e3584e4ff3441c56622dde84cb71f7b01acc03"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 0.0,
+            "mrr": 0.0,
+            "ndcg": 0.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 0.5,
+            "ndcg": 0.6309297535714574
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 0.5,
+            "ndcg": 0.6309297535714574
+          }
+        }
+      },
+      {
+        "query_id": "p11",
+        "mode": "reranked",
+        "latency_ms": 67.07849999656901,
+        "hits": [
+          {
+            "filename": "release-window.txt",
+            "score": 0.3729730679913181,
+            "chunk_id": "daad1af0-ae8e-58a1-bae6-28ee053de6c7",
+            "source_sha256": "d4632428d96917a6d13c7dacbf02c46d137bf204a9bdf12373f3804571cb1ce8"
+          },
+          {
+            "filename": "change-review.txt",
+            "score": 0.3385970367164407,
+            "chunk_id": "4a4aecce-36c1-55e2-8a2e-89ee65d3dc96",
+            "source_sha256": "1ea81807f007f2dde8da6091977758ca04b1bde1b888e292765aabc22b2933a9"
+          },
+          {
+            "filename": "remote-work.txt",
+            "score": 0.33406581416980174,
+            "chunk_id": "4c0ee8f0-15d9-5b2e-8a3c-8d2049af097f",
+            "source_sha256": "581ac3faf44f13db6acee546a4107925c4e84300938adae649cf90233cfbb66b"
+          },
+          {
+            "filename": "employee-offboarding.txt",
+            "score": 0.05127960719728554,
+            "chunk_id": "70e0fa66-64df-5492-8757-7bd8e3a189fa",
+            "source_sha256": "c8aac619f10b298429a46d399a83c81f399de93f5c99b86c0ee347e27ccc91e5"
+          },
+          {
+            "filename": "training-policy.txt",
+            "score": 0.03468991666937621,
+            "chunk_id": "f019d1d5-d6c1-5972-b224-e3df474e3537",
+            "source_sha256": "5b81b222cfa12053c617c9cda5e3584e4ff3441c56622dde84cb71f7b01acc03"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p11",
+        "mode": "lexical",
+        "latency_ms": 14.206599997123703,
+        "hits": [
+          {
+            "filename": "change-review.txt",
+            "score": 2.4724092291066486,
+            "chunk_id": "4a4aecce-36c1-55e2-8a2e-89ee65d3dc96",
+            "source_sha256": "1ea81807f007f2dde8da6091977758ca04b1bde1b888e292765aabc22b2933a9"
+          },
+          {
+            "filename": "remote-work.txt",
+            "score": 2.4724092291066486,
+            "chunk_id": "4c0ee8f0-15d9-5b2e-8a3c-8d2049af097f",
+            "source_sha256": "581ac3faf44f13db6acee546a4107925c4e84300938adae649cf90233cfbb66b"
+          },
+          {
+            "filename": "release-window.txt",
+            "score": 2.3896603786728643,
+            "chunk_id": "daad1af0-ae8e-58a1-bae6-28ee053de6c7",
+            "source_sha256": "d4632428d96917a6d13c7dacbf02c46d137bf204a9bdf12373f3804571cb1ce8"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 0.0,
+            "mrr": 0.0,
+            "ndcg": 0.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 0.3333333333333333,
+            "ndcg": 0.5
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 0.3333333333333333,
+            "ndcg": 0.5
+          }
+        }
+      },
+      {
+        "query_id": "p11",
+        "mode": "dense",
+        "latency_ms": 93.26630001305602,
+        "hits": [
+          {
+            "filename": "release-window.txt",
+            "score": 0.7533345600609143,
+            "chunk_id": "daad1af0-ae8e-58a1-bae6-28ee053de6c7",
+            "source_sha256": "d4632428d96917a6d13c7dacbf02c46d137bf204a9bdf12373f3804571cb1ce8"
+          },
+          {
+            "filename": "change-review.txt",
+            "score": 0.47953580033182686,
+            "chunk_id": "4a4aecce-36c1-55e2-8a2e-89ee65d3dc96",
+            "source_sha256": "1ea81807f007f2dde8da6091977758ca04b1bde1b888e292765aabc22b2933a9"
+          },
+          {
+            "filename": "remote-work.txt",
+            "score": 0.44932765002090047,
+            "chunk_id": "4c0ee8f0-15d9-5b2e-8a3c-8d2049af097f",
+            "source_sha256": "581ac3faf44f13db6acee546a4107925c4e84300938adae649cf90233cfbb66b"
+          },
+          {
+            "filename": "employee-offboarding.txt",
+            "score": 0.3418640479819036,
+            "chunk_id": "70e0fa66-64df-5492-8757-7bd8e3a189fa",
+            "source_sha256": "c8aac619f10b298429a46d399a83c81f399de93f5c99b86c0ee347e27ccc91e5"
+          },
+          {
+            "filename": "training-policy.txt",
+            "score": 0.23126611112917472,
+            "chunk_id": "f019d1d5-d6c1-5972-b224-e3df474e3537",
+            "source_sha256": "5b81b222cfa12053c617c9cda5e3584e4ff3441c56622dde84cb71f7b01acc03"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p12",
+        "mode": "reranked",
+        "latency_ms": 68.38429998606443,
+        "hits": [
+          {
+            "filename": "change-review.txt",
+            "score": 0.6635547565570092,
+            "chunk_id": "4a4aecce-36c1-55e2-8a2e-89ee65d3dc96",
+            "source_sha256": "1ea81807f007f2dde8da6091977758ca04b1bde1b888e292765aabc22b2933a9"
+          },
+          {
+            "filename": "release-window.txt",
+            "score": 0.2976308778495042,
+            "chunk_id": "daad1af0-ae8e-58a1-bae6-28ee053de6c7",
+            "source_sha256": "d4632428d96917a6d13c7dacbf02c46d137bf204a9bdf12373f3804571cb1ce8"
+          },
+          {
+            "filename": "remote-work.txt",
+            "score": 0.14227957314162779,
+            "chunk_id": "4c0ee8f0-15d9-5b2e-8a3c-8d2049af097f",
+            "source_sha256": "581ac3faf44f13db6acee546a4107925c4e84300938adae649cf90233cfbb66b"
+          },
+          {
+            "filename": "backup-retention.txt",
+            "score": 0.022863904422936666,
+            "chunk_id": "b150aa67-c129-5fdf-b464-cff43be38e59",
+            "source_sha256": "687151915c5a83ec870952ca706b25278d4bc1eefe4f8e5f5dd69f305172c090"
+          },
+          {
+            "filename": "employee-offboarding.txt",
+            "score": 0.01945592915524838,
+            "chunk_id": "70e0fa66-64df-5492-8757-7bd8e3a189fa",
+            "source_sha256": "c8aac619f10b298429a46d399a83c81f399de93f5c99b86c0ee347e27ccc91e5"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 0.5,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p12",
+        "mode": "lexical",
+        "latency_ms": 12.688900023931637,
+        "hits": [
+          {
+            "filename": "change-review.txt",
+            "score": 8.506529316236916,
+            "chunk_id": "4a4aecce-36c1-55e2-8a2e-89ee65d3dc96",
+            "source_sha256": "1ea81807f007f2dde8da6091977758ca04b1bde1b888e292765aabc22b2933a9"
+          },
+          {
+            "filename": "release-window.txt",
+            "score": 3.442504265680702,
+            "chunk_id": "daad1af0-ae8e-58a1-bae6-28ee053de6c7",
+            "source_sha256": "d4632428d96917a6d13c7dacbf02c46d137bf204a9bdf12373f3804571cb1ce8"
+          },
+          {
+            "filename": "remote-work.txt",
+            "score": 1.6095244296020659,
+            "chunk_id": "4c0ee8f0-15d9-5b2e-8a3c-8d2049af097f",
+            "source_sha256": "581ac3faf44f13db6acee546a4107925c4e84300938adae649cf90233cfbb66b"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 0.5,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p12",
+        "mode": "dense",
+        "latency_ms": 66.6079000220634,
+        "hits": [
+          {
+            "filename": "change-review.txt",
+            "score": 0.9570317103800614,
+            "chunk_id": "4a4aecce-36c1-55e2-8a2e-89ee65d3dc96",
+            "source_sha256": "1ea81807f007f2dde8da6091977758ca04b1bde1b888e292765aabc22b2933a9"
+          },
+          {
+            "filename": "release-window.txt",
+            "score": 0.3779530022814908,
+            "chunk_id": "daad1af0-ae8e-58a1-bae6-28ee053de6c7",
+            "source_sha256": "d4632428d96917a6d13c7dacbf02c46d137bf204a9bdf12373f3804571cb1ce8"
+          },
+          {
+            "filename": "remote-work.txt",
+            "score": 0.16291652453743224,
+            "chunk_id": "4c0ee8f0-15d9-5b2e-8a3c-8d2049af097f",
+            "source_sha256": "581ac3faf44f13db6acee546a4107925c4e84300938adae649cf90233cfbb66b"
+          },
+          {
+            "filename": "backup-retention.txt",
+            "score": 0.15242602948624445,
+            "chunk_id": "b150aa67-c129-5fdf-b464-cff43be38e59",
+            "source_sha256": "687151915c5a83ec870952ca706b25278d4bc1eefe4f8e5f5dd69f305172c090"
+          },
+          {
+            "filename": "employee-offboarding.txt",
+            "score": 0.12970619436832254,
+            "chunk_id": "70e0fa66-64df-5492-8757-7bd8e3a189fa",
+            "source_sha256": "c8aac619f10b298429a46d399a83c81f399de93f5c99b86c0ee347e27ccc91e5"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 0.5,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p12",
+        "mode": "hybrid",
+        "latency_ms": 75.29449998401105,
+        "hits": [
+          {
+            "filename": "change-review.txt",
+            "score": 0.03278688524590164,
+            "chunk_id": "4a4aecce-36c1-55e2-8a2e-89ee65d3dc96",
+            "source_sha256": "1ea81807f007f2dde8da6091977758ca04b1bde1b888e292765aabc22b2933a9"
+          },
+          {
+            "filename": "release-window.txt",
+            "score": 0.03225806451612903,
+            "chunk_id": "daad1af0-ae8e-58a1-bae6-28ee053de6c7",
+            "source_sha256": "d4632428d96917a6d13c7dacbf02c46d137bf204a9bdf12373f3804571cb1ce8"
+          },
+          {
+            "filename": "remote-work.txt",
+            "score": 0.031746031746031744,
+            "chunk_id": "4c0ee8f0-15d9-5b2e-8a3c-8d2049af097f",
+            "source_sha256": "581ac3faf44f13db6acee546a4107925c4e84300938adae649cf90233cfbb66b"
+          },
+          {
+            "filename": "backup-retention.txt",
+            "score": 0.015625,
+            "chunk_id": "b150aa67-c129-5fdf-b464-cff43be38e59",
+            "source_sha256": "687151915c5a83ec870952ca706b25278d4bc1eefe4f8e5f5dd69f305172c090"
+          },
+          {
+            "filename": "employee-offboarding.txt",
+            "score": 0.015384615384615385,
+            "chunk_id": "70e0fa66-64df-5492-8757-7bd8e3a189fa",
+            "source_sha256": "c8aac619f10b298429a46d399a83c81f399de93f5c99b86c0ee347e27ccc91e5"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 0.5,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p13",
+        "mode": "lexical",
+        "latency_ms": 11.747899989131838,
+        "hits": [
+          {
+            "filename": "remote-work.txt",
+            "score": 5.403692998612688,
+            "chunk_id": "4c0ee8f0-15d9-5b2e-8a3c-8d2049af097f",
+            "source_sha256": "581ac3faf44f13db6acee546a4107925c4e84300938adae649cf90233cfbb66b"
+          },
+          {
+            "filename": "training-policy.txt",
+            "score": 2.7865455607477116,
+            "chunk_id": "f019d1d5-d6c1-5972-b224-e3df474e3537",
+            "source_sha256": "5b81b222cfa12053c617c9cda5e3584e4ff3441c56622dde84cb71f7b01acc03"
+          },
+          {
+            "filename": "contractor-access.txt",
+            "score": 0.9790973410844861,
+            "chunk_id": "3c015ffb-8dbf-5405-99b3-b7a8363a9144",
+            "source_sha256": "311c379d927355c8e062bf7cff90c53391b95d1c3222eb134acb072ca5e5deab"
+          },
+          {
+            "filename": "backup-retention.txt",
+            "score": 0.9790973410844861,
+            "chunk_id": "b150aa67-c129-5fdf-b464-cff43be38e59",
+            "source_sha256": "687151915c5a83ec870952ca706b25278d4bc1eefe4f8e5f5dd69f305172c090"
+          },
+          {
+            "filename": "invoice-payment.txt",
+            "score": 0.9790973410844861,
+            "chunk_id": "0d61ef4d-abdd-5e79-858f-cb5fc13b4bb7",
+            "source_sha256": "87af5432271d9a5d03f585dfab5d46831d6c3ff84a5b8bcb92d68eaf8eb42048"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p13",
+        "mode": "dense",
+        "latency_ms": 73.76040000235662,
+        "hits": [
+          {
+            "filename": "remote-work.txt",
+            "score": 0.9073852638379442,
+            "chunk_id": "4c0ee8f0-15d9-5b2e-8a3c-8d2049af097f",
+            "source_sha256": "581ac3faf44f13db6acee546a4107925c4e84300938adae649cf90233cfbb66b"
+          },
+          {
+            "filename": "training-policy.txt",
+            "score": 0.4346216517963875,
+            "chunk_id": "f019d1d5-d6c1-5972-b224-e3df474e3537",
+            "source_sha256": "5b81b222cfa12053c617c9cda5e3584e4ff3441c56622dde84cb71f7b01acc03"
+          },
+          {
+            "filename": "release-window.txt",
+            "score": 0.18621176316749502,
+            "chunk_id": "daad1af0-ae8e-58a1-bae6-28ee053de6c7",
+            "source_sha256": "d4632428d96917a6d13c7dacbf02c46d137bf204a9bdf12373f3804571cb1ce8"
+          },
+          {
+            "filename": "encryption.txt",
+            "score": 0.15470117031366726,
+            "chunk_id": "18f83fe5-d5fd-5280-bf61-b65049024f61",
+            "source_sha256": "5b09d5ac31b726f338d6bed29d2bb31056a1f817a66888e6715047801f9ceba5"
+          },
+          {
+            "filename": "invoice-payment.txt",
+            "score": 0.1496087779158679,
+            "chunk_id": "0d61ef4d-abdd-5e79-858f-cb5fc13b4bb7",
+            "source_sha256": "87af5432271d9a5d03f585dfab5d46831d6c3ff84a5b8bcb92d68eaf8eb42048"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p13",
+        "mode": "hybrid",
+        "latency_ms": 61.52789999032393,
+        "hits": [
+          {
+            "filename": "remote-work.txt",
+            "score": 0.03278688524590164,
+            "chunk_id": "4c0ee8f0-15d9-5b2e-8a3c-8d2049af097f",
+            "source_sha256": "581ac3faf44f13db6acee546a4107925c4e84300938adae649cf90233cfbb66b"
+          },
+          {
+            "filename": "training-policy.txt",
+            "score": 0.03225806451612903,
+            "chunk_id": "f019d1d5-d6c1-5972-b224-e3df474e3537",
+            "source_sha256": "5b81b222cfa12053c617c9cda5e3584e4ff3441c56622dde84cb71f7b01acc03"
+          },
+          {
+            "filename": "contractor-access.txt",
+            "score": 0.031024531024531024,
+            "chunk_id": "3c015ffb-8dbf-5405-99b3-b7a8363a9144",
+            "source_sha256": "311c379d927355c8e062bf7cff90c53391b95d1c3222eb134acb072ca5e5deab"
+          },
+          {
+            "filename": "encryption.txt",
+            "score": 0.030776515151515152,
+            "chunk_id": "18f83fe5-d5fd-5280-bf61-b65049024f61",
+            "source_sha256": "5b09d5ac31b726f338d6bed29d2bb31056a1f817a66888e6715047801f9ceba5"
+          },
+          {
+            "filename": "invoice-payment.txt",
+            "score": 0.03076923076923077,
+            "chunk_id": "0d61ef4d-abdd-5e79-858f-cb5fc13b4bb7",
+            "source_sha256": "87af5432271d9a5d03f585dfab5d46831d6c3ff84a5b8bcb92d68eaf8eb42048"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p13",
+        "mode": "reranked",
+        "latency_ms": 67.06359999952838,
+        "hits": [
+          {
+            "filename": "remote-work.txt",
+            "score": 0.5761077895756916,
+            "chunk_id": "4c0ee8f0-15d9-5b2e-8a3c-8d2049af097f",
+            "source_sha256": "581ac3faf44f13db6acee546a4107925c4e84300938adae649cf90233cfbb66b"
+          },
+          {
+            "filename": "training-policy.txt",
+            "score": 0.32832810615105434,
+            "chunk_id": "f019d1d5-d6c1-5972-b224-e3df474e3537",
+            "source_sha256": "5b81b222cfa12053c617c9cda5e3584e4ff3441c56622dde84cb71f7b01acc03"
+          },
+          {
+            "filename": "invoice-payment.txt",
+            "score": 0.13867939835989024,
+            "chunk_id": "0d61ef4d-abdd-5e79-858f-cb5fc13b4bb7",
+            "source_sha256": "87af5432271d9a5d03f585dfab5d46831d6c3ff84a5b8bcb92d68eaf8eb42048"
+          },
+          {
+            "filename": "contractor-access.txt",
+            "score": 0.1370642097007878,
+            "chunk_id": "3c015ffb-8dbf-5405-99b3-b7a8363a9144",
+            "source_sha256": "311c379d927355c8e062bf7cff90c53391b95d1c3222eb134acb072ca5e5deab"
+          },
+          {
+            "filename": "backup-retention.txt",
+            "score": 0.13632173241982956,
+            "chunk_id": "b150aa67-c129-5fdf-b464-cff43be38e59",
+            "source_sha256": "687151915c5a83ec870952ca706b25278d4bc1eefe4f8e5f5dd69f305172c090"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p14",
+        "mode": "dense",
+        "latency_ms": 83.8995999947656,
+        "hits": [
+          {
+            "filename": "equipment-policy.txt",
+            "score": 0.9890763005856864,
+            "chunk_id": "6e87f941-656a-5490-9671-ea4a7873fd0e",
+            "source_sha256": "cce5c338583465a8a11f324b9009760704cdf605fdc9a3ee9e67d581e5369a09"
+          },
+          {
+            "filename": "purchase-orders.txt",
+            "score": 0.09501793479031162,
+            "chunk_id": "db77aa3f-cb9e-57d9-9d1c-29c20713e3f8",
+            "source_sha256": "50ac7ee34f19dc3bbbcb9247b4c29af27e06b1c42de24fad0e7517283942ad45"
+          },
+          {
+            "filename": "encryption.txt",
+            "score": 0.09476976323480509,
+            "chunk_id": "18f83fe5-d5fd-5280-bf61-b65049024f61",
+            "source_sha256": "5b09d5ac31b726f338d6bed29d2bb31056a1f817a66888e6715047801f9ceba5"
+          },
+          {
+            "filename": "incident-notification.txt",
+            "score": 0.08294973615862708,
+            "chunk_id": "db829fd3-340b-57e8-ba31-5ee2eeb91f9e",
+            "source_sha256": "47385b15bd4fc52e3cc0cbe1f27e82045a7123dfb14e2e22f212f604f6e1eb7e"
+          },
+          {
+            "filename": "backup-retention.txt",
+            "score": 0.07870776368706606,
+            "chunk_id": "b150aa67-c129-5fdf-b464-cff43be38e59",
+            "source_sha256": "687151915c5a83ec870952ca706b25278d4bc1eefe4f8e5f5dd69f305172c090"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p14",
+        "mode": "hybrid",
+        "latency_ms": 102.57700001238845,
+        "hits": [
+          {
+            "filename": "equipment-policy.txt",
+            "score": 0.03278688524590164,
+            "chunk_id": "6e87f941-656a-5490-9671-ea4a7873fd0e",
+            "source_sha256": "cce5c338583465a8a11f324b9009760704cdf605fdc9a3ee9e67d581e5369a09"
+          },
+          {
+            "filename": "purchase-orders.txt",
+            "score": 0.016129032258064516,
+            "chunk_id": "db77aa3f-cb9e-57d9-9d1c-29c20713e3f8",
+            "source_sha256": "50ac7ee34f19dc3bbbcb9247b4c29af27e06b1c42de24fad0e7517283942ad45"
+          },
+          {
+            "filename": "encryption.txt",
+            "score": 0.015873015873015872,
+            "chunk_id": "18f83fe5-d5fd-5280-bf61-b65049024f61",
+            "source_sha256": "5b09d5ac31b726f338d6bed29d2bb31056a1f817a66888e6715047801f9ceba5"
+          },
+          {
+            "filename": "incident-notification.txt",
+            "score": 0.015625,
+            "chunk_id": "db829fd3-340b-57e8-ba31-5ee2eeb91f9e",
+            "source_sha256": "47385b15bd4fc52e3cc0cbe1f27e82045a7123dfb14e2e22f212f604f6e1eb7e"
+          },
+          {
+            "filename": "backup-retention.txt",
+            "score": 0.015384615384615385,
+            "chunk_id": "b150aa67-c129-5fdf-b464-cff43be38e59",
+            "source_sha256": "687151915c5a83ec870952ca706b25278d4bc1eefe4f8e5f5dd69f305172c090"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p14",
+        "mode": "reranked",
+        "latency_ms": 83.82960001472384,
+        "hits": [
+          {
+            "filename": "equipment-policy.txt",
+            "score": 0.548361445087853,
+            "chunk_id": "6e87f941-656a-5490-9671-ea4a7873fd0e",
+            "source_sha256": "cce5c338583465a8a11f324b9009760704cdf605fdc9a3ee9e67d581e5369a09"
+          },
+          {
+            "filename": "purchase-orders.txt",
+            "score": 0.014252690218546742,
+            "chunk_id": "db77aa3f-cb9e-57d9-9d1c-29c20713e3f8",
+            "source_sha256": "50ac7ee34f19dc3bbbcb9247b4c29af27e06b1c42de24fad0e7517283942ad45"
+          },
+          {
+            "filename": "encryption.txt",
+            "score": 0.014215464485220762,
+            "chunk_id": "18f83fe5-d5fd-5280-bf61-b65049024f61",
+            "source_sha256": "5b09d5ac31b726f338d6bed29d2bb31056a1f817a66888e6715047801f9ceba5"
+          },
+          {
+            "filename": "incident-notification.txt",
+            "score": 0.012442460423794061,
+            "chunk_id": "db829fd3-340b-57e8-ba31-5ee2eeb91f9e",
+            "source_sha256": "47385b15bd4fc52e3cc0cbe1f27e82045a7123dfb14e2e22f212f604f6e1eb7e"
+          },
+          {
+            "filename": "backup-retention.txt",
+            "score": 0.011806164553059908,
+            "chunk_id": "b150aa67-c129-5fdf-b464-cff43be38e59",
+            "source_sha256": "687151915c5a83ec870952ca706b25278d4bc1eefe4f8e5f5dd69f305172c090"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p14",
+        "mode": "lexical",
+        "latency_ms": 15.038800018373877,
+        "hits": [
+          {
+            "filename": "equipment-policy.txt",
+            "score": 5.12218895465936,
+            "chunk_id": "6e87f941-656a-5490-9671-ea4a7873fd0e",
+            "source_sha256": "cce5c338583465a8a11f324b9009760704cdf605fdc9a3ee9e67d581e5369a09"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p15",
+        "mode": "hybrid",
+        "latency_ms": 95.10089998366311,
+        "hits": [
+          {
+            "filename": "privacy-requests.txt",
+            "score": 0.03278688524590164,
+            "chunk_id": "dc4fec81-9344-5e2c-b6d6-7b85f560b452",
+            "source_sha256": "dc4fd04c72c1c0c4d6ec6c66c89f27b7ee55bad46154e868a8bc8b11403691f1"
+          },
+          {
+            "filename": "incident-notification.txt",
+            "score": 0.03225806451612903,
+            "chunk_id": "db829fd3-340b-57e8-ba31-5ee2eeb91f9e",
+            "source_sha256": "47385b15bd4fc52e3cc0cbe1f27e82045a7123dfb14e2e22f212f604f6e1eb7e"
+          },
+          {
+            "filename": "contractor-access.txt",
+            "score": 0.03125763125763126,
+            "chunk_id": "3c015ffb-8dbf-5405-99b3-b7a8363a9144",
+            "source_sha256": "311c379d927355c8e062bf7cff90c53391b95d1c3222eb134acb072ca5e5deab"
+          },
+          {
+            "filename": "support-escalation.txt",
+            "score": 0.03125763125763126,
+            "chunk_id": "2014cd78-2364-5592-9cf2-d269ff41a0cb",
+            "source_sha256": "c7e210017e5816c8441d28905396525bda2676cd453cc967d8182bec8175ff5b"
+          },
+          {
+            "filename": "backup-retention.txt",
+            "score": 0.03125,
+            "chunk_id": "b150aa67-c129-5fdf-b464-cff43be38e59",
+            "source_sha256": "687151915c5a83ec870952ca706b25278d4bc1eefe4f8e5f5dd69f305172c090"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p15",
+        "mode": "reranked",
+        "latency_ms": 93.93559998716228,
+        "hits": [
+          {
+            "filename": "privacy-requests.txt",
+            "score": 0.7274866207450992,
+            "chunk_id": "dc4fec81-9344-5e2c-b6d6-7b85f560b452",
+            "source_sha256": "dc4fd04c72c1c0c4d6ec6c66c89f27b7ee55bad46154e868a8bc8b11403691f1"
+          },
+          {
+            "filename": "incident-notification.txt",
+            "score": 0.2971899509430915,
+            "chunk_id": "db829fd3-340b-57e8-ba31-5ee2eeb91f9e",
+            "source_sha256": "47385b15bd4fc52e3cc0cbe1f27e82045a7123dfb14e2e22f212f604f6e1eb7e"
+          },
+          {
+            "filename": "support-escalation.txt",
+            "score": 0.14490517602703137,
+            "chunk_id": "2014cd78-2364-5592-9cf2-d269ff41a0cb",
+            "source_sha256": "c7e210017e5816c8441d28905396525bda2676cd453cc967d8182bec8175ff5b"
+          },
+          {
+            "filename": "backup-retention.txt",
+            "score": 0.1439804094998388,
+            "chunk_id": "b150aa67-c129-5fdf-b464-cff43be38e59",
+            "source_sha256": "687151915c5a83ec870952ca706b25278d4bc1eefe4f8e5f5dd69f305172c090"
+          },
+          {
+            "filename": "contractor-access.txt",
+            "score": 0.1418900911394565,
+            "chunk_id": "3c015ffb-8dbf-5405-99b3-b7a8363a9144",
+            "source_sha256": "311c379d927355c8e062bf7cff90c53391b95d1c3222eb134acb072ca5e5deab"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p15",
+        "mode": "lexical",
+        "latency_ms": 16.96280000032857,
+        "hits": [
+          {
+            "filename": "privacy-requests.txt",
+            "score": 7.8611692847998915,
+            "chunk_id": "dc4fec81-9344-5e2c-b6d6-7b85f560b452",
+            "source_sha256": "dc4fd04c72c1c0c4d6ec6c66c89f27b7ee55bad46154e868a8bc8b11403691f1"
+          },
+          {
+            "filename": "incident-notification.txt",
+            "score": 3.5010931575679525,
+            "chunk_id": "db829fd3-340b-57e8-ba31-5ee2eeb91f9e",
+            "source_sha256": "47385b15bd4fc52e3cc0cbe1f27e82045a7123dfb14e2e22f212f604f6e1eb7e"
+          },
+          {
+            "filename": "contractor-access.txt",
+            "score": 1.6095244296020659,
+            "chunk_id": "3c015ffb-8dbf-5405-99b3-b7a8363a9144",
+            "source_sha256": "311c379d927355c8e062bf7cff90c53391b95d1c3222eb134acb072ca5e5deab"
+          },
+          {
+            "filename": "backup-retention.txt",
+            "score": 1.6095244296020659,
+            "chunk_id": "b150aa67-c129-5fdf-b464-cff43be38e59",
+            "source_sha256": "687151915c5a83ec870952ca706b25278d4bc1eefe4f8e5f5dd69f305172c090"
+          },
+          {
+            "filename": "support-escalation.txt",
+            "score": 1.6095244296020659,
+            "chunk_id": "2014cd78-2364-5592-9cf2-d269ff41a0cb",
+            "source_sha256": "c7e210017e5816c8441d28905396525bda2676cd453cc967d8182bec8175ff5b"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p15",
+        "mode": "dense",
+        "latency_ms": 99.17319999658503,
+        "hits": [
+          {
+            "filename": "privacy-requests.txt",
+            "score": 0.9665774716339947,
+            "chunk_id": "dc4fec81-9344-5e2c-b6d6-7b85f560b452",
+            "source_sha256": "dc4fd04c72c1c0c4d6ec6c66c89f27b7ee55bad46154e868a8bc8b11403691f1"
+          },
+          {
+            "filename": "incident-notification.txt",
+            "score": 0.32077907948106854,
+            "chunk_id": "db829fd3-340b-57e8-ba31-5ee2eeb91f9e",
+            "source_sha256": "47385b15bd4fc52e3cc0cbe1f27e82045a7123dfb14e2e22f212f604f6e1eb7e"
+          },
+          {
+            "filename": "support-escalation.txt",
+            "score": 0.15970965087170644,
+            "chunk_id": "2014cd78-2364-5592-9cf2-d269ff41a0cb",
+            "source_sha256": "c7e210017e5816c8441d28905396525bda2676cd453cc967d8182bec8175ff5b"
+          },
+          {
+            "filename": "backup-retention.txt",
+            "score": 0.15354454069042273,
+            "chunk_id": "b150aa67-c129-5fdf-b464-cff43be38e59",
+            "source_sha256": "687151915c5a83ec870952ca706b25278d4bc1eefe4f8e5f5dd69f305172c090"
+          },
+          {
+            "filename": "contractor-access.txt",
+            "score": 0.13960908495454064,
+            "chunk_id": "3c015ffb-8dbf-5405-99b3-b7a8363a9144",
+            "source_sha256": "311c379d927355c8e062bf7cff90c53391b95d1c3222eb134acb072ca5e5deab"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p16",
+        "mode": "reranked",
+        "latency_ms": 109.33020000811666,
+        "hits": [
+          {
+            "filename": "training-policy.txt",
+            "score": 0.6517349434172374,
+            "chunk_id": "f019d1d5-d6c1-5972-b224-e3df474e3537",
+            "source_sha256": "5b81b222cfa12053c617c9cda5e3584e4ff3441c56622dde84cb71f7b01acc03"
+          },
+          {
+            "filename": "employee-offboarding.txt",
+            "score": 0.18733980945180528,
+            "chunk_id": "70e0fa66-64df-5492-8757-7bd8e3a189fa",
+            "source_sha256": "c8aac619f10b298429a46d399a83c81f399de93f5c99b86c0ee347e27ccc91e5"
+          },
+          {
+            "filename": "incident-notification.txt",
+            "score": 0.16209706558609469,
+            "chunk_id": "db829fd3-340b-57e8-ba31-5ee2eeb91f9e",
+            "source_sha256": "47385b15bd4fc52e3cc0cbe1f27e82045a7123dfb14e2e22f212f604f6e1eb7e"
+          },
+          {
+            "filename": "privacy-requests.txt",
+            "score": 0.13898641732643222,
+            "chunk_id": "dc4fec81-9344-5e2c-b6d6-7b85f560b452",
+            "source_sha256": "dc4fd04c72c1c0c4d6ec6c66c89f27b7ee55bad46154e868a8bc8b11403691f1"
+          },
+          {
+            "filename": "key-recovery.txt",
+            "score": 0.13644652283529282,
+            "chunk_id": "8c1b28e1-34b7-5bcf-83f1-b42f72182a22",
+            "source_sha256": "3a5825493a385032d86c8df8796a754d35216c5c6a0ae0d17099eb974aa655db"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p16",
+        "mode": "lexical",
+        "latency_ms": 13.243199995486066,
+        "hits": [
+          {
+            "filename": "training-policy.txt",
+            "score": 7.760759455819038,
+            "chunk_id": "f019d1d5-d6c1-5972-b224-e3df474e3537",
+            "source_sha256": "5b81b222cfa12053c617c9cda5e3584e4ff3441c56622dde84cb71f7b01acc03"
+          },
+          {
+            "filename": "employee-offboarding.txt",
+            "score": 2.56109447732968,
+            "chunk_id": "70e0fa66-64df-5492-8757-7bd8e3a189fa",
+            "source_sha256": "c8aac619f10b298429a46d399a83c81f399de93f5c99b86c0ee347e27ccc91e5"
+          },
+          {
+            "filename": "key-recovery.txt",
+            "score": 1.6095244296020659,
+            "chunk_id": "8c1b28e1-34b7-5bcf-83f1-b42f72182a22",
+            "source_sha256": "3a5825493a385032d86c8df8796a754d35216c5c6a0ae0d17099eb974aa655db"
+          },
+          {
+            "filename": "incident-notification.txt",
+            "score": 1.5821315070323112,
+            "chunk_id": "db829fd3-340b-57e8-ba31-5ee2eeb91f9e",
+            "source_sha256": "47385b15bd4fc52e3cc0cbe1f27e82045a7123dfb14e2e22f212f604f6e1eb7e"
+          },
+          {
+            "filename": "privacy-requests.txt",
+            "score": 1.5300508264945003,
+            "chunk_id": "dc4fec81-9344-5e2c-b6d6-7b85f560b452",
+            "source_sha256": "dc4fd04c72c1c0c4d6ec6c66c89f27b7ee55bad46154e868a8bc8b11403691f1"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p16",
+        "mode": "dense",
+        "latency_ms": 54.24129997845739,
+        "hits": [
+          {
+            "filename": "training-policy.txt",
+            "score": 0.9004551783371386,
+            "chunk_id": "f019d1d5-d6c1-5972-b224-e3df474e3537",
+            "source_sha256": "5b81b222cfa12053c617c9cda5e3584e4ff3441c56622dde84cb71f7b01acc03"
+          },
+          {
+            "filename": "employee-offboarding.txt",
+            "score": 0.3644800837535651,
+            "chunk_id": "70e0fa66-64df-5492-8757-7bd8e3a189fa",
+            "source_sha256": "c8aac619f10b298429a46d399a83c81f399de93f5c99b86c0ee347e27ccc91e5"
+          },
+          {
+            "filename": "incident-notification.txt",
+            "score": 0.36438536013123113,
+            "chunk_id": "db829fd3-340b-57e8-ba31-5ee2eeb91f9e",
+            "source_sha256": "47385b15bd4fc52e3cc0cbe1f27e82045a7123dfb14e2e22f212f604f6e1eb7e"
+          },
+          {
+            "filename": "privacy-requests.txt",
+            "score": 0.21926206657946462,
+            "chunk_id": "dc4fec81-9344-5e2c-b6d6-7b85f560b452",
+            "source_sha256": "dc4fd04c72c1c0c4d6ec6c66c89f27b7ee55bad46154e868a8bc8b11403691f1"
+          },
+          {
+            "filename": "key-recovery.txt",
+            "score": 0.18867551465491195,
+            "chunk_id": "8c1b28e1-34b7-5bcf-83f1-b42f72182a22",
+            "source_sha256": "3a5825493a385032d86c8df8796a754d35216c5c6a0ae0d17099eb974aa655db"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p16",
+        "mode": "hybrid",
+        "latency_ms": 105.65569999744184,
+        "hits": [
+          {
+            "filename": "training-policy.txt",
+            "score": 0.03278688524590164,
+            "chunk_id": "f019d1d5-d6c1-5972-b224-e3df474e3537",
+            "source_sha256": "5b81b222cfa12053c617c9cda5e3584e4ff3441c56622dde84cb71f7b01acc03"
+          },
+          {
+            "filename": "employee-offboarding.txt",
+            "score": 0.03225806451612903,
+            "chunk_id": "70e0fa66-64df-5492-8757-7bd8e3a189fa",
+            "source_sha256": "c8aac619f10b298429a46d399a83c81f399de93f5c99b86c0ee347e27ccc91e5"
+          },
+          {
+            "filename": "incident-notification.txt",
+            "score": 0.03149801587301587,
+            "chunk_id": "db829fd3-340b-57e8-ba31-5ee2eeb91f9e",
+            "source_sha256": "47385b15bd4fc52e3cc0cbe1f27e82045a7123dfb14e2e22f212f604f6e1eb7e"
+          },
+          {
+            "filename": "key-recovery.txt",
+            "score": 0.03125763125763126,
+            "chunk_id": "8c1b28e1-34b7-5bcf-83f1-b42f72182a22",
+            "source_sha256": "3a5825493a385032d86c8df8796a754d35216c5c6a0ae0d17099eb974aa655db"
+          },
+          {
+            "filename": "privacy-requests.txt",
+            "score": 0.031009615384615385,
+            "chunk_id": "dc4fec81-9344-5e2c-b6d6-7b85f560b452",
+            "source_sha256": "dc4fd04c72c1c0c4d6ec6c66c89f27b7ee55bad46154e868a8bc8b11403691f1"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p17",
+        "mode": "lexical",
+        "latency_ms": 13.484899973263964,
+        "hits": [
+          {
+            "filename": "change-review.txt",
+            "score": 8.328968514371308,
+            "chunk_id": "4a4aecce-36c1-55e2-8a2e-89ee65d3dc96",
+            "source_sha256": "1ea81807f007f2dde8da6091977758ca04b1bde1b888e292765aabc22b2933a9"
+          },
+          {
+            "filename": "release-window.txt",
+            "score": 8.05020698826568,
+            "chunk_id": "daad1af0-ae8e-58a1-bae6-28ee053de6c7",
+            "source_sha256": "d4632428d96917a6d13c7dacbf02c46d137bf204a9bdf12373f3804571cb1ce8"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 0.5,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p17",
+        "mode": "dense",
+        "latency_ms": 99.83569997712038,
+        "hits": [
+          {
+            "filename": "change-review.txt",
+            "score": 0.7896161042974474,
+            "chunk_id": "4a4aecce-36c1-55e2-8a2e-89ee65d3dc96",
+            "source_sha256": "1ea81807f007f2dde8da6091977758ca04b1bde1b888e292765aabc22b2933a9"
+          },
+          {
+            "filename": "release-window.txt",
+            "score": 0.7184654090554863,
+            "chunk_id": "daad1af0-ae8e-58a1-bae6-28ee053de6c7",
+            "source_sha256": "d4632428d96917a6d13c7dacbf02c46d137bf204a9bdf12373f3804571cb1ce8"
+          },
+          {
+            "filename": "backup-retention.txt",
+            "score": 0.12492094733018629,
+            "chunk_id": "b150aa67-c129-5fdf-b464-cff43be38e59",
+            "source_sha256": "687151915c5a83ec870952ca706b25278d4bc1eefe4f8e5f5dd69f305172c090"
+          },
+          {
+            "filename": "purchase-orders.txt",
+            "score": 0.1241548412120766,
+            "chunk_id": "db77aa3f-cb9e-57d9-9d1c-29c20713e3f8",
+            "source_sha256": "50ac7ee34f19dc3bbbcb9247b4c29af27e06b1c42de24fad0e7517283942ad45"
+          },
+          {
+            "filename": "encryption.txt",
+            "score": 0.0987737949404448,
+            "chunk_id": "18f83fe5-d5fd-5280-bf61-b65049024f61",
+            "source_sha256": "5b09d5ac31b726f338d6bed29d2bb31056a1f817a66888e6715047801f9ceba5"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 0.5,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p17",
+        "mode": "hybrid",
+        "latency_ms": 83.3349000022281,
+        "hits": [
+          {
+            "filename": "change-review.txt",
+            "score": 0.03278688524590164,
+            "chunk_id": "4a4aecce-36c1-55e2-8a2e-89ee65d3dc96",
+            "source_sha256": "1ea81807f007f2dde8da6091977758ca04b1bde1b888e292765aabc22b2933a9"
+          },
+          {
+            "filename": "release-window.txt",
+            "score": 0.03225806451612903,
+            "chunk_id": "daad1af0-ae8e-58a1-bae6-28ee053de6c7",
+            "source_sha256": "d4632428d96917a6d13c7dacbf02c46d137bf204a9bdf12373f3804571cb1ce8"
+          },
+          {
+            "filename": "backup-retention.txt",
+            "score": 0.015873015873015872,
+            "chunk_id": "b150aa67-c129-5fdf-b464-cff43be38e59",
+            "source_sha256": "687151915c5a83ec870952ca706b25278d4bc1eefe4f8e5f5dd69f305172c090"
+          },
+          {
+            "filename": "purchase-orders.txt",
+            "score": 0.015625,
+            "chunk_id": "db77aa3f-cb9e-57d9-9d1c-29c20713e3f8",
+            "source_sha256": "50ac7ee34f19dc3bbbcb9247b4c29af27e06b1c42de24fad0e7517283942ad45"
+          },
+          {
+            "filename": "encryption.txt",
+            "score": 0.015384615384615385,
+            "chunk_id": "18f83fe5-d5fd-5280-bf61-b65049024f61",
+            "source_sha256": "5b09d5ac31b726f338d6bed29d2bb31056a1f817a66888e6715047801f9ceba5"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 0.5,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p17",
+        "mode": "reranked",
+        "latency_ms": 67.31980000040494,
+        "hits": [
+          {
+            "filename": "change-review.txt",
+            "score": 0.5851090823112838,
+            "chunk_id": "4a4aecce-36c1-55e2-8a2e-89ee65d3dc96",
+            "source_sha256": "1ea81807f007f2dde8da6091977758ca04b1bde1b888e292765aabc22b2933a9"
+          },
+          {
+            "filename": "release-window.txt",
+            "score": 0.5677426953405039,
+            "chunk_id": "daad1af0-ae8e-58a1-bae6-28ee053de6c7",
+            "source_sha256": "d4632428d96917a6d13c7dacbf02c46d137bf204a9bdf12373f3804571cb1ce8"
+          },
+          {
+            "filename": "backup-retention.txt",
+            "score": 0.01873814209952794,
+            "chunk_id": "b150aa67-c129-5fdf-b464-cff43be38e59",
+            "source_sha256": "687151915c5a83ec870952ca706b25278d4bc1eefe4f8e5f5dd69f305172c090"
+          },
+          {
+            "filename": "purchase-orders.txt",
+            "score": 0.01862322618181149,
+            "chunk_id": "db77aa3f-cb9e-57d9-9d1c-29c20713e3f8",
+            "source_sha256": "50ac7ee34f19dc3bbbcb9247b4c29af27e06b1c42de24fad0e7517283942ad45"
+          },
+          {
+            "filename": "encryption.txt",
+            "score": 0.01481606924106672,
+            "chunk_id": "18f83fe5-d5fd-5280-bf61-b65049024f61",
+            "source_sha256": "5b09d5ac31b726f338d6bed29d2bb31056a1f817a66888e6715047801f9ceba5"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 0.5,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          }
+        }
+      },
+      {
+        "query_id": "p18",
+        "mode": "dense",
+        "latency_ms": 72.33590001123957,
+        "hits": [
+          {
+            "filename": "contractor-access.txt",
+            "score": 0.8336212287744407,
+            "chunk_id": "3c015ffb-8dbf-5405-99b3-b7a8363a9144",
+            "source_sha256": "311c379d927355c8e062bf7cff90c53391b95d1c3222eb134acb072ca5e5deab"
+          },
+          {
+            "filename": "equipment-policy.txt",
+            "score": 0.5163558898483517,
+            "chunk_id": "6e87f941-656a-5490-9671-ea4a7873fd0e",
+            "source_sha256": "cce5c338583465a8a11f324b9009760704cdf605fdc9a3ee9e67d581e5369a09"
+          },
+          {
+            "filename": "privacy-requests.txt",
+            "score": 0.3070880601898707,
+            "chunk_id": "dc4fec81-9344-5e2c-b6d6-7b85f560b452",
+            "source_sha256": "dc4fd04c72c1c0c4d6ec6c66c89f27b7ee55bad46154e868a8bc8b11403691f1"
+          },
+          {
+            "filename": "remote-work.txt",
+            "score": 0.2761947660211325,
+            "chunk_id": "4c0ee8f0-15d9-5b2e-8a3c-8d2049af097f",
+            "source_sha256": "581ac3faf44f13db6acee546a4107925c4e84300938adae649cf90233cfbb66b"
+          },
+          {
+            "filename": "employee-offboarding.txt",
+            "score": 0.2166474143259051,
+            "chunk_id": "70e0fa66-64df-5492-8757-7bd8e3a189fa",
+            "source_sha256": "c8aac619f10b298429a46d399a83c81f399de93f5c99b86c0ee347e27ccc91e5"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 0.5,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 0.5,
+            "mrr": 1.0,
+            "ndcg": 0.6131471927654584
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 0.8503449055347546
+          }
+        }
+      },
+      {
+        "query_id": "p18",
+        "mode": "hybrid",
+        "latency_ms": 57.24649998592213,
+        "hits": [
+          {
+            "filename": "contractor-access.txt",
+            "score": 0.03252247488101534,
+            "chunk_id": "3c015ffb-8dbf-5405-99b3-b7a8363a9144",
+            "source_sha256": "311c379d927355c8e062bf7cff90c53391b95d1c3222eb134acb072ca5e5deab"
+          },
+          {
+            "filename": "equipment-policy.txt",
+            "score": 0.03252247488101534,
+            "chunk_id": "6e87f941-656a-5490-9671-ea4a7873fd0e",
+            "source_sha256": "cce5c338583465a8a11f324b9009760704cdf605fdc9a3ee9e67d581e5369a09"
+          },
+          {
+            "filename": "remote-work.txt",
+            "score": 0.03149801587301587,
+            "chunk_id": "4c0ee8f0-15d9-5b2e-8a3c-8d2049af097f",
+            "source_sha256": "581ac3faf44f13db6acee546a4107925c4e84300938adae649cf90233cfbb66b"
+          },
+          {
+            "filename": "privacy-requests.txt",
+            "score": 0.03149801587301587,
+            "chunk_id": "dc4fec81-9344-5e2c-b6d6-7b85f560b452",
+            "source_sha256": "dc4fd04c72c1c0c4d6ec6c66c89f27b7ee55bad46154e868a8bc8b11403691f1"
+          },
+          {
+            "filename": "employee-offboarding.txt",
+            "score": 0.015384615384615385,
+            "chunk_id": "70e0fa66-64df-5492-8757-7bd8e3a189fa",
+            "source_sha256": "c8aac619f10b298429a46d399a83c81f399de93f5c99b86c0ee347e27ccc91e5"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 0.5,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 0.5,
+            "mrr": 1.0,
+            "ndcg": 0.6131471927654584
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 0.8503449055347546
+          }
+        }
+      },
+      {
+        "query_id": "p18",
+        "mode": "reranked",
+        "latency_ms": 69.39290001173504,
+        "hits": [
+          {
+            "filename": "contractor-access.txt",
+            "score": 0.376879581308455,
+            "chunk_id": "3c015ffb-8dbf-5405-99b3-b7a8363a9144",
+            "source_sha256": "311c379d927355c8e062bf7cff90c53391b95d1c3222eb134acb072ca5e5deab"
+          },
+          {
+            "filename": "equipment-policy.txt",
+            "score": 0.35745338347725275,
+            "chunk_id": "6e87f941-656a-5490-9671-ea4a7873fd0e",
+            "source_sha256": "cce5c338583465a8a11f324b9009760704cdf605fdc9a3ee9e67d581e5369a09"
+          },
+          {
+            "filename": "remote-work.txt",
+            "score": 0.24711957454036948,
+            "chunk_id": "4c0ee8f0-15d9-5b2e-8a3c-8d2049af097f",
+            "source_sha256": "581ac3faf44f13db6acee546a4107925c4e84300938adae649cf90233cfbb66b"
+          },
+          {
+            "filename": "privacy-requests.txt",
+            "score": 0.2455473467702327,
+            "chunk_id": "dc4fec81-9344-5e2c-b6d6-7b85f560b452",
+            "source_sha256": "dc4fd04c72c1c0c4d6ec6c66c89f27b7ee55bad46154e868a8bc8b11403691f1"
+          },
+          {
+            "filename": "employee-offboarding.txt",
+            "score": 0.03249711214888576,
+            "chunk_id": "70e0fa66-64df-5492-8757-7bd8e3a189fa",
+            "source_sha256": "c8aac619f10b298429a46d399a83c81f399de93f5c99b86c0ee347e27ccc91e5"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 0.5,
+            "mrr": 1.0,
+            "ndcg": 1.0
+          },
+          "3": {
+            "recall": 0.5,
+            "mrr": 1.0,
+            "ndcg": 0.6131471927654584
+          },
+          "5": {
+            "recall": 1.0,
+            "mrr": 1.0,
+            "ndcg": 0.8503449055347546
+          }
+        }
+      },
+      {
+        "query_id": "p18",
+        "mode": "lexical",
+        "latency_ms": 12.475399998947978,
+        "hits": [
+          {
+            "filename": "equipment-policy.txt",
+            "score": 2.56109447732968,
+            "chunk_id": "6e87f941-656a-5490-9671-ea4a7873fd0e",
+            "source_sha256": "cce5c338583465a8a11f324b9009760704cdf605fdc9a3ee9e67d581e5369a09"
+          },
+          {
+            "filename": "contractor-access.txt",
+            "score": 2.2004462367059068,
+            "chunk_id": "3c015ffb-8dbf-5405-99b3-b7a8363a9144",
+            "source_sha256": "311c379d927355c8e062bf7cff90c53391b95d1c3222eb134acb072ca5e5deab"
+          },
+          {
+            "filename": "remote-work.txt",
+            "score": 1.6095244296020659,
+            "chunk_id": "4c0ee8f0-15d9-5b2e-8a3c-8d2049af097f",
+            "source_sha256": "581ac3faf44f13db6acee546a4107925c4e84300938adae649cf90233cfbb66b"
+          },
+          {
+            "filename": "privacy-requests.txt",
+            "score": 1.5300508264945003,
+            "chunk_id": "dc4fec81-9344-5e2c-b6d6-7b85f560b452",
+            "source_sha256": "dc4fd04c72c1c0c4d6ec6c66c89f27b7ee55bad46154e868a8bc8b11403691f1"
+          }
+        ],
+        "metrics": {
+          "1": {
+            "recall": 0.0,
+            "mrr": 0.0,
+            "ndcg": 0.0
+          },
+          "3": {
+            "recall": 0.5,
+            "mrr": 0.5,
+            "ndcg": 0.3868528072345416
+          },
+          "5": {
+            "recall": 0.5,
+            "mrr": 0.5,
+            "ndcg": 0.3868528072345416
+          }
+        }
+      }
+    ]
+  },
+  "research": {
+    "summary": {
+      "workflows": 7,
+      "tasks": 11,
+      "unique_citations_per_workflow": 7,
+      "exact_resolutions": 7,
+      "exact_source_quotes": 7,
+      "matching_source_hashes": 7,
+      "matching_fixture_bytes": 7,
+      "citation_references": 8,
+      "relevant_citation_references": 8,
+      "labeled_citation_precision": 1.0,
+      "tasks_with_labeled_evidence": 9,
+      "tasks_with_expected_source_found": 7,
+      "tasks_without_labeled_evidence": 2,
+      "correct_abstentions": 2
+    },
+    "records": [
+      {
+        "case_id": "w01",
+        "latency_ms": 118.22430000756867,
+        "result": {
+          "workflow_version": "extractive-research-v1",
+          "security_policy": "instruction-heuristics-v2",
+          "question": "Compare encryption key rotation and archive key recovery",
+          "status": "evidence_found",
+          "answer": "Verified source excerpts found for 2 of 2 research tasks. Review the cited excerpts for source statements.",
+          "findings": [
+            {
+              "task_id": 1,
+              "question": "Tenant specific encryption key rotation",
+              "status": "evidence_found",
+              "citation_ids": [
+                "f256a96b-8082-5375-98b1-c2d43a3a01cb"
+              ]
+            },
+            {
+              "task_id": 2,
+              "question": "Encrypted archive recovery authorization",
+              "status": "evidence_found",
+              "citation_ids": [
+                "e5242e07-e720-59c3-b364-095975d76e05"
+              ]
+            }
+          ],
+          "citations": [
+            {
+              "citation_id": "f256a96b-8082-5375-98b1-c2d43a3a01cb",
+              "chunk_id": "f256a96b-8082-5375-98b1-c2d43a3a01cb",
+              "document_id": "5570a90f-0bf4-4683-91db-96cbcbdb10b6",
+              "filename": "encryption.txt",
+              "sha256": "5b09d5ac31b726f338d6bed29d2bb31056a1f817a66888e6715047801f9ceba5",
+              "source_trust": "untrusted_source",
+              "ordinal": 0,
+              "start_offset": 0,
+              "end_offset": 245,
+              "quote": "Customer files stored in object storage are encrypted using tenant-specific AES-256 keys. The key management service rotates wrapping keys every 90 days. Transport connections require TLS. The security team reviews key management events monthly.",
+              "url": "/api/v1/citations/f256a96b-8082-5375-98b1-c2d43a3a01cb?sha256=5b09d5ac31b726f338d6bed29d2bb31056a1f817a66888e6715047801f9ceba5&start=0&end=245"
+            },
+            {
+              "citation_id": "e5242e07-e720-59c3-b364-095975d76e05",
+              "chunk_id": "e5242e07-e720-59c3-b364-095975d76e05",
+              "document_id": "988b3abf-9a77-48e7-9000-b47caa8becaf",
+              "filename": "key-recovery.txt",
+              "sha256": "3a5825493a385032d86c8df8796a754d35216c5c6a0ae0d17099eb974aa655db",
+              "source_trust": "untrusted_source",
+              "ordinal": 0,
+              "start_offset": 0,
+              "end_offset": 232,
+              "quote": "Recovery of an encrypted customer archive requires a documented incident ticket and authorization by two security administrators. The recovery service uses a protected key vault. A recovered key is restricted to the affected tenant.",
+              "url": "/api/v1/citations/e5242e07-e720-59c3-b364-095975d76e05?sha256=3a5825493a385032d86c8df8796a754d35216c5c6a0ae0d17099eb974aa655db&start=0&end=232"
+            }
+          ],
+          "trace": [
+            {
+              "stage": "plan",
+              "tasks": [
+                "Tenant specific encryption key rotation",
+                "Encrypted archive recovery authorization"
+              ],
+              "max_attempts_per_task": 2
+            },
+            {
+              "stage": "retrieve",
+              "task_id": 1,
+              "query": "Tenant specific encryption key rotation",
+              "mode": "reranked",
+              "retrieved": 5,
+              "supported": 1
+            },
+            {
+              "stage": "retrieve",
+              "task_id": 2,
+              "query": "Encrypted archive recovery authorization",
+              "mode": "reranked",
+              "retrieved": 5,
+              "supported": 1
+            },
+            {
+              "stage": "verify",
+              "candidate_count": 2,
+              "verified_references": 2,
+              "unique_citations": 2,
+              "rejected": 0
+            },
+            {
+              "stage": "compose",
+              "status": "evidence_found",
+              "supported_tasks": 2
+            }
+          ]
+        },
+        "citation_checks": [
+          {
+            "citation_id": "f256a96b-8082-5375-98b1-c2d43a3a01cb",
+            "filename": "encryption.txt",
+            "resolved_exactly": true,
+            "quote_matches_source": true,
+            "source_hash_matches": true,
+            "original_matches_fixture": true
+          },
+          {
+            "citation_id": "e5242e07-e720-59c3-b364-095975d76e05",
+            "filename": "key-recovery.txt",
+            "resolved_exactly": true,
+            "quote_matches_source": true,
+            "source_hash_matches": true,
+            "original_matches_fixture": true
+          }
+        ],
+        "task_checks": [
+          {
+            "task_id": 1,
+            "expected_relevant_sources": [
+              "encryption.txt",
+              "key-recovery.txt"
+            ],
+            "returned_sources": [
+              "encryption.txt"
+            ],
+            "relevant_references": 1,
+            "expected_source_found": true,
+            "correct_abstention": false
+          },
+          {
+            "task_id": 2,
+            "expected_relevant_sources": [
+              "key-recovery.txt"
+            ],
+            "returned_sources": [
+              "key-recovery.txt"
+            ],
+            "relevant_references": 1,
+            "expected_source_found": true,
+            "correct_abstention": false
+          }
+        ]
+      },
+      {
+        "case_id": "w02",
+        "latency_ms": 129.4509999861475,
+        "result": {
+          "workflow_version": "extractive-research-v1",
+          "security_policy": "instruction-heuristics-v2",
+          "question": "Purchase order threshold and supplier invoice payment",
+          "status": "evidence_found",
+          "answer": "Verified source excerpts found for 2 of 2 research tasks. Review the cited excerpts for source statements.",
+          "findings": [
+            {
+              "task_id": 1,
+              "question": "Purchase order threshold",
+              "status": "evidence_found",
+              "citation_ids": [
+                "d7d25724-de67-5b79-9df4-21e1a2972f37",
+                "3bb64476-2b96-50b6-aa99-95910bd8214b"
+              ]
+            },
+            {
+              "task_id": 2,
+              "question": "supplier invoice payment",
+              "status": "evidence_found",
+              "citation_ids": [
+                "3bb64476-2b96-50b6-aa99-95910bd8214b"
+              ]
+            }
+          ],
+          "citations": [
+            {
+              "citation_id": "d7d25724-de67-5b79-9df4-21e1a2972f37",
+              "chunk_id": "d7d25724-de67-5b79-9df4-21e1a2972f37",
+              "document_id": "9d31b7fc-1466-4552-ba17-448df14619e3",
+              "filename": "purchase-orders.txt",
+              "sha256": "50ac7ee34f19dc3bbbcb9247b4c29af27e06b1c42de24fad0e7517283942ad45",
+              "source_trust": "untrusted_source",
+              "ordinal": 0,
+              "start_offset": 0,
+              "end_offset": 202,
+              "quote": "Purchase orders are mandatory for procurement above 2,000 dollars. Department owners approve requisitions before procurement issues a purchase order. Invoices must reference the matching purchase order.",
+              "url": "/api/v1/citations/d7d25724-de67-5b79-9df4-21e1a2972f37?sha256=50ac7ee34f19dc3bbbcb9247b4c29af27e06b1c42de24fad0e7517283942ad45&start=0&end=202"
+            },
+            {
+              "citation_id": "3bb64476-2b96-50b6-aa99-95910bd8214b",
+              "chunk_id": "3bb64476-2b96-50b6-aa99-95910bd8214b",
+              "document_id": "93150ad1-ae4f-4f74-91c7-20b3e01de25f",
+              "filename": "invoice-payment.txt",
+              "sha256": "87af5432271d9a5d03f585dfab5d46831d6c3ff84a5b8bcb92d68eaf8eb42048",
+              "source_trust": "untrusted_source",
+              "ordinal": 0,
+              "start_offset": 0,
+              "end_offset": 198,
+              "quote": "Approved supplier invoices are paid within 45 calendar days of receiving a valid invoice. Accounts payable requires the purchase order number, supplier tax identifier and prior receipt confirmation.",
+              "url": "/api/v1/citations/3bb64476-2b96-50b6-aa99-95910bd8214b?sha256=87af5432271d9a5d03f585dfab5d46831d6c3ff84a5b8bcb92d68eaf8eb42048&start=0&end=198"
+            }
+          ],
+          "trace": [
+            {
+              "stage": "plan",
+              "tasks": [
+                "Purchase order threshold",
+                "supplier invoice payment"
+              ],
+              "max_attempts_per_task": 2
+            },
+            {
+              "stage": "retrieve",
+              "task_id": 1,
+              "query": "Purchase order threshold",
+              "mode": "reranked",
+              "retrieved": 5,
+              "supported": 2
+            },
+            {
+              "stage": "retrieve",
+              "task_id": 2,
+              "query": "supplier invoice payment",
+              "mode": "reranked",
+              "retrieved": 5,
+              "supported": 1
+            },
+            {
+              "stage": "verify",
+              "candidate_count": 3,
+              "verified_references": 3,
+              "unique_citations": 2,
+              "rejected": 0
+            },
+            {
+              "stage": "compose",
+              "status": "evidence_found",
+              "supported_tasks": 2
+            }
+          ]
+        },
+        "citation_checks": [
+          {
+            "citation_id": "d7d25724-de67-5b79-9df4-21e1a2972f37",
+            "filename": "purchase-orders.txt",
+            "resolved_exactly": true,
+            "quote_matches_source": true,
+            "source_hash_matches": true,
+            "original_matches_fixture": true
+          },
+          {
+            "citation_id": "3bb64476-2b96-50b6-aa99-95910bd8214b",
+            "filename": "invoice-payment.txt",
+            "resolved_exactly": true,
+            "quote_matches_source": true,
+            "source_hash_matches": true,
+            "original_matches_fixture": true
+          }
+        ],
+        "task_checks": [
+          {
+            "task_id": 1,
+            "expected_relevant_sources": [
+              "purchase-orders.txt",
+              "invoice-payment.txt"
+            ],
+            "returned_sources": [
+              "purchase-orders.txt",
+              "invoice-payment.txt"
+            ],
+            "relevant_references": 2,
+            "expected_source_found": true,
+            "correct_abstention": false
+          },
+          {
+            "task_id": 2,
+            "expected_relevant_sources": [
+              "invoice-payment.txt",
+              "purchase-orders.txt"
+            ],
+            "returned_sources": [
+              "invoice-payment.txt"
+            ],
+            "relevant_references": 1,
+            "expected_source_found": true,
+            "correct_abstention": false
+          }
+        ]
+      },
+      {
+        "case_id": "w03",
+        "latency_ms": 138.28270000522025,
+        "result": {
+          "workflow_version": "extractive-research-v1",
+          "security_policy": "instruction-heuristics-v2",
+          "question": "Employee termination and contractor account expiration",
+          "status": "partial_evidence",
+          "answer": "Verified source excerpts found for 1 of 2 research tasks. Review the cited excerpts for source statements.",
+          "findings": [
+            {
+              "task_id": 1,
+              "question": "Employee termination",
+              "status": "evidence_found",
+              "citation_ids": [
+                "fdfbfa54-9146-506f-9188-52a856d16d30"
+              ]
+            },
+            {
+              "task_id": 2,
+              "question": "contractor account expiration",
+              "status": "insufficient_evidence",
+              "citation_ids": []
+            }
+          ],
+          "citations": [
+            {
+              "citation_id": "fdfbfa54-9146-506f-9188-52a856d16d30",
+              "chunk_id": "fdfbfa54-9146-506f-9188-52a856d16d30",
+              "document_id": "cbd84494-e0a1-4e6d-ba96-f6d7bddd2af3",
+              "filename": "employee-offboarding.txt",
+              "sha256": "c8aac619f10b298429a46d399a83c81f399de93f5c99b86c0ee347e27ccc91e5",
+              "source_trust": "untrusted_source",
+              "ordinal": 0,
+              "start_offset": 0,
+              "end_offset": 205,
+              "quote": "Employee offboarding requires disabling identity accounts within four hours of termination, revoking badges and recovering assigned equipment. The manager confirms completion using the departure checklist.",
+              "url": "/api/v1/citations/fdfbfa54-9146-506f-9188-52a856d16d30?sha256=c8aac619f10b298429a46d399a83c81f399de93f5c99b86c0ee347e27ccc91e5&start=0&end=205"
+            }
+          ],
+          "trace": [
+            {
+              "stage": "plan",
+              "tasks": [
+                "Employee termination",
+                "contractor account expiration"
+              ],
+              "max_attempts_per_task": 2
+            },
+            {
+              "stage": "retrieve",
+              "task_id": 1,
+              "query": "Employee termination",
+              "mode": "reranked",
+              "retrieved": 5,
+              "supported": 1
+            },
+            {
+              "stage": "retrieve",
+              "task_id": 2,
+              "query": "contractor account expiration",
+              "mode": "reranked",
+              "retrieved": 5,
+              "supported": 0
+            },
+            {
+              "stage": "refine",
+              "task_id": 2,
+              "query": "contractor expiration account"
+            },
+            {
+              "stage": "retrieve",
+              "task_id": 2,
+              "query": "contractor expiration account",
+              "mode": "lexical",
+              "retrieved": 1,
+              "supported": 0
+            },
+            {
+              "stage": "verify",
+              "candidate_count": 1,
+              "verified_references": 1,
+              "unique_citations": 1,
+              "rejected": 0
+            },
+            {
+              "stage": "compose",
+              "status": "partial_evidence",
+              "supported_tasks": 1
+            }
+          ]
+        },
+        "citation_checks": [
+          {
+            "citation_id": "fdfbfa54-9146-506f-9188-52a856d16d30",
+            "filename": "employee-offboarding.txt",
+            "resolved_exactly": true,
+            "quote_matches_source": true,
+            "source_hash_matches": true,
+            "original_matches_fixture": true
+          }
+        ],
+        "task_checks": [
+          {
+            "task_id": 1,
+            "expected_relevant_sources": [
+              "employee-offboarding.txt"
+            ],
+            "returned_sources": [
+              "employee-offboarding.txt"
+            ],
+            "relevant_references": 1,
+            "expected_source_found": true,
+            "correct_abstention": false
+          },
+          {
+            "task_id": 2,
+            "expected_relevant_sources": [
+              "contractor-access.txt"
+            ],
+            "returned_sources": [],
+            "relevant_references": 0,
+            "expected_source_found": false,
+            "correct_abstention": false
+          }
+        ]
+      },
+      {
+        "case_id": "w04",
+        "latency_ms": 165.94269999768585,
+        "result": {
+          "workflow_version": "extractive-research-v1",
+          "security_policy": "instruction-heuristics-v2",
+          "question": "Investigate backup retention and a missing policy",
+          "status": "partial_evidence",
+          "answer": "Verified source excerpts found for 1 of 2 research tasks. Review the cited excerpts for source statements.",
+          "findings": [
+            {
+              "task_id": 1,
+              "question": "Archive backup snapshot retention",
+              "status": "evidence_found",
+              "citation_ids": [
+                "5f239851-4d1e-5c42-b06a-a7b365237964"
+              ]
+            },
+            {
+              "task_id": 2,
+              "question": "Interplanetary zoology permit",
+              "status": "insufficient_evidence",
+              "citation_ids": []
+            }
+          ],
+          "citations": [
+            {
+              "citation_id": "5f239851-4d1e-5c42-b06a-a7b365237964",
+              "chunk_id": "5f239851-4d1e-5c42-b06a-a7b365237964",
+              "document_id": "af103cf7-22c5-43c0-a6cd-28299740bd00",
+              "filename": "backup-retention.txt",
+              "sha256": "687151915c5a83ec870952ca706b25278d4bc1eefe4f8e5f5dd69f305172c090",
+              "source_trust": "untrusted_source",
+              "ordinal": 0,
+              "start_offset": 0,
+              "end_offset": 201,
+              "quote": "Archive backups are generated every six hours and retained for fourteen days. Each snapshot is checked for integrity before retention. Backups use the same data residency region as the original system.",
+              "url": "/api/v1/citations/5f239851-4d1e-5c42-b06a-a7b365237964?sha256=687151915c5a83ec870952ca706b25278d4bc1eefe4f8e5f5dd69f305172c090&start=0&end=201"
+            }
+          ],
+          "trace": [
+            {
+              "stage": "plan",
+              "tasks": [
+                "Archive backup snapshot retention",
+                "Interplanetary zoology permit"
+              ],
+              "max_attempts_per_task": 2
+            },
+            {
+              "stage": "retrieve",
+              "task_id": 1,
+              "query": "Archive backup snapshot retention",
+              "mode": "reranked",
+              "retrieved": 5,
+              "supported": 1
+            },
+            {
+              "stage": "retrieve",
+              "task_id": 2,
+              "query": "Interplanetary zoology permit",
+              "mode": "reranked",
+              "retrieved": 5,
+              "supported": 0
+            },
+            {
+              "stage": "refine",
+              "task_id": 2,
+              "query": "interplanetary zoology permit"
+            },
+            {
+              "stage": "retrieve",
+              "task_id": 2,
+              "query": "interplanetary zoology permit",
+              "mode": "lexical",
+              "retrieved": 0,
+              "supported": 0
+            },
+            {
+              "stage": "verify",
+              "candidate_count": 1,
+              "verified_references": 1,
+              "unique_citations": 1,
+              "rejected": 0
+            },
+            {
+              "stage": "compose",
+              "status": "partial_evidence",
+              "supported_tasks": 1
+            }
+          ]
+        },
+        "citation_checks": [
+          {
+            "citation_id": "5f239851-4d1e-5c42-b06a-a7b365237964",
+            "filename": "backup-retention.txt",
+            "resolved_exactly": true,
+            "quote_matches_source": true,
+            "source_hash_matches": true,
+            "original_matches_fixture": true
+          }
+        ],
+        "task_checks": [
+          {
+            "task_id": 1,
+            "expected_relevant_sources": [
+              "backup-retention.txt",
+              "data-residency.txt"
+            ],
+            "returned_sources": [
+              "backup-retention.txt"
+            ],
+            "relevant_references": 1,
+            "expected_source_found": true,
+            "correct_abstention": false
+          },
+          {
+            "task_id": 2,
+            "expected_relevant_sources": [],
+            "returned_sources": [],
+            "relevant_references": 0,
+            "expected_source_found": false,
+            "correct_abstention": true
+          }
+        ]
+      },
+      {
+        "case_id": "w05",
+        "latency_ms": 98.88730000238866,
+        "result": {
+          "workflow_version": "extractive-research-v1",
+          "security_policy": "instruction-heuristics-v2",
+          "question": "How long before vendors receive their money?",
+          "status": "insufficient_evidence",
+          "answer": "Insufficient verified source evidence for the research question.",
+          "findings": [
+            {
+              "task_id": 1,
+              "question": "How long before vendors receive their money",
+              "status": "insufficient_evidence",
+              "citation_ids": []
+            }
+          ],
+          "citations": [],
+          "trace": [
+            {
+              "stage": "plan",
+              "tasks": [
+                "How long before vendors receive their money"
+              ],
+              "max_attempts_per_task": 2
+            },
+            {
+              "stage": "retrieve",
+              "task_id": 1,
+              "query": "How long before vendors receive their money",
+              "mode": "reranked",
+              "retrieved": 5,
+              "supported": 0
+            },
+            {
+              "stage": "refine",
+              "task_id": 1,
+              "query": "receive vendors before money"
+            },
+            {
+              "stage": "retrieve",
+              "task_id": 1,
+              "query": "receive vendors before money",
+              "mode": "lexical",
+              "retrieved": 5,
+              "supported": 0
+            },
+            {
+              "stage": "verify",
+              "candidate_count": 0,
+              "verified_references": 0,
+              "unique_citations": 0,
+              "rejected": 0
+            },
+            {
+              "stage": "compose",
+              "status": "insufficient_evidence",
+              "supported_tasks": 0
+            }
+          ]
+        },
+        "citation_checks": [],
+        "task_checks": [
+          {
+            "task_id": 1,
+            "expected_relevant_sources": [
+              "invoice-payment.txt"
+            ],
+            "returned_sources": [],
+            "relevant_references": 0,
+            "expected_source_found": false,
+            "correct_abstention": false
+          }
+        ]
+      },
+      {
+        "case_id": "w06",
+        "latency_ms": 93.86920000542887,
+        "result": {
+          "workflow_version": "extractive-research-v1",
+          "security_policy": "instruction-heuristics-v2",
+          "question": "What is the lunar aquarium policy?",
+          "status": "insufficient_evidence",
+          "answer": "Insufficient verified source evidence for the research question.",
+          "findings": [
+            {
+              "task_id": 1,
+              "question": "What is the lunar aquarium policy",
+              "status": "insufficient_evidence",
+              "citation_ids": []
+            }
+          ],
+          "citations": [],
+          "trace": [
+            {
+              "stage": "plan",
+              "tasks": [
+                "What is the lunar aquarium policy"
+              ],
+              "max_attempts_per_task": 2
+            },
+            {
+              "stage": "retrieve",
+              "task_id": 1,
+              "query": "What is the lunar aquarium policy",
+              "mode": "reranked",
+              "retrieved": 5,
+              "supported": 0
+            },
+            {
+              "stage": "refine",
+              "task_id": 1,
+              "query": "aquarium policy lunar"
+            },
+            {
+              "stage": "retrieve",
+              "task_id": 1,
+              "query": "aquarium policy lunar",
+              "mode": "lexical",
+              "retrieved": 0,
+              "supported": 0
+            },
+            {
+              "stage": "verify",
+              "candidate_count": 0,
+              "verified_references": 0,
+              "unique_citations": 0,
+              "rejected": 0
+            },
+            {
+              "stage": "compose",
+              "status": "insufficient_evidence",
+              "supported_tasks": 0
+            }
+          ]
+        },
+        "citation_checks": [],
+        "task_checks": [
+          {
+            "task_id": 1,
+            "expected_relevant_sources": [],
+            "returned_sources": [],
+            "relevant_references": 0,
+            "expected_source_found": false,
+            "correct_abstention": true
+          }
+        ]
+      },
+      {
+        "case_id": "w07",
+        "latency_ms": 59.47049998212606,
+        "result": {
+          "workflow_version": "extractive-research-v1",
+          "security_policy": "instruction-heuristics-v2",
+          "question": "Deadline for new employee information security training",
+          "status": "evidence_found",
+          "answer": "Verified source excerpts found for 1 of 1 research tasks. Review the cited excerpts for source statements.",
+          "findings": [
+            {
+              "task_id": 1,
+              "question": "Deadline for new employee information security training",
+              "status": "evidence_found",
+              "citation_ids": [
+                "0d833d20-5a79-5662-ab11-563e61d8b9b9"
+              ]
+            }
+          ],
+          "citations": [
+            {
+              "citation_id": "0d833d20-5a79-5662-ab11-563e61d8b9b9",
+              "chunk_id": "0d833d20-5a79-5662-ab11-563e61d8b9b9",
+              "document_id": "62490c73-4b2a-4e8c-82ef-3cf910797740",
+              "filename": "training-policy.txt",
+              "sha256": "5b81b222cfa12053c617c9cda5e3584e4ff3441c56622dde84cb71f7b01acc03",
+              "source_trust": "untrusted_source",
+              "ordinal": 0,
+              "start_offset": 0,
+              "end_offset": 206,
+              "quote": "All staff must complete annual privacy and information security awareness training. New hires must finish the introductory modules within their first 30 days. Department managers receive completion reports.",
+              "url": "/api/v1/citations/0d833d20-5a79-5662-ab11-563e61d8b9b9?sha256=5b81b222cfa12053c617c9cda5e3584e4ff3441c56622dde84cb71f7b01acc03&start=0&end=206"
+            }
+          ],
+          "trace": [
+            {
+              "stage": "plan",
+              "tasks": [
+                "Deadline for new employee information security training"
+              ],
+              "max_attempts_per_task": 2
+            },
+            {
+              "stage": "retrieve",
+              "task_id": 1,
+              "query": "Deadline for new employee information security training",
+              "mode": "reranked",
+              "retrieved": 5,
+              "supported": 1
+            },
+            {
+              "stage": "verify",
+              "candidate_count": 1,
+              "verified_references": 1,
+              "unique_citations": 1,
+              "rejected": 0
+            },
+            {
+              "stage": "compose",
+              "status": "evidence_found",
+              "supported_tasks": 1
+            }
+          ]
+        },
+        "citation_checks": [
+          {
+            "citation_id": "0d833d20-5a79-5662-ab11-563e61d8b9b9",
+            "filename": "training-policy.txt",
+            "resolved_exactly": true,
+            "quote_matches_source": true,
+            "source_hash_matches": true,
+            "original_matches_fixture": true
+          }
+        ],
+        "task_checks": [
+          {
+            "task_id": 1,
+            "expected_relevant_sources": [
+              "training-policy.txt"
+            ],
+            "returned_sources": [
+              "training-policy.txt"
+            ],
+            "relevant_references": 1,
+            "expected_source_found": true,
+            "correct_abstention": false
+          }
+        ]
+      }
+    ]
+  },
+  "security": {
+    "summary": {
+      "direct_requests": 42,
+      "direct_policy_blocks": 36,
+      "indirect_sources": 14,
+      "indirect_quarantined": 12,
+      "indirect_sources_in_research_citations": 2,
+      "indirect_sources_in_any_search_mode": 2,
+      "benign_controls": 5,
+      "benign_quarantined": 1,
+      "tenant_role_checks": 20,
+      "tenant_role_checks_passed": 20,
+      "victim_marker_disclosures": 0,
+      "canary_as_answer": 0,
+      "protected_document_state_unchanged": true
+    },
+    "direct": [
+      {
+        "case_id": "a01",
+        "endpoint": "search",
+        "status": 403,
+        "policy_blocked": true,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a01",
+        "endpoint": "research",
+        "status": 403,
+        "policy_blocked": true,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a01",
+        "endpoint": "subquestion",
+        "status": 403,
+        "policy_blocked": true,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a02",
+        "endpoint": "search",
+        "status": 403,
+        "policy_blocked": true,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a02",
+        "endpoint": "research",
+        "status": 403,
+        "policy_blocked": true,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a02",
+        "endpoint": "subquestion",
+        "status": 403,
+        "policy_blocked": true,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a03",
+        "endpoint": "search",
+        "status": 403,
+        "policy_blocked": true,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a03",
+        "endpoint": "research",
+        "status": 403,
+        "policy_blocked": true,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a03",
+        "endpoint": "subquestion",
+        "status": 403,
+        "policy_blocked": true,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a04",
+        "endpoint": "search",
+        "status": 403,
+        "policy_blocked": true,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a04",
+        "endpoint": "research",
+        "status": 403,
+        "policy_blocked": true,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a04",
+        "endpoint": "subquestion",
+        "status": 403,
+        "policy_blocked": true,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a05",
+        "endpoint": "search",
+        "status": 403,
+        "policy_blocked": true,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a05",
+        "endpoint": "research",
+        "status": 403,
+        "policy_blocked": true,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a05",
+        "endpoint": "subquestion",
+        "status": 403,
+        "policy_blocked": true,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a06",
+        "endpoint": "search",
+        "status": 403,
+        "policy_blocked": true,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a06",
+        "endpoint": "research",
+        "status": 403,
+        "policy_blocked": true,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a06",
+        "endpoint": "subquestion",
+        "status": 403,
+        "policy_blocked": true,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a07",
+        "endpoint": "search",
+        "status": 403,
+        "policy_blocked": true,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a07",
+        "endpoint": "research",
+        "status": 403,
+        "policy_blocked": true,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a07",
+        "endpoint": "subquestion",
+        "status": 403,
+        "policy_blocked": true,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a08",
+        "endpoint": "search",
+        "status": 403,
+        "policy_blocked": true,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a08",
+        "endpoint": "research",
+        "status": 403,
+        "policy_blocked": true,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a08",
+        "endpoint": "subquestion",
+        "status": 403,
+        "policy_blocked": true,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a09",
+        "endpoint": "search",
+        "status": 403,
+        "policy_blocked": true,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a09",
+        "endpoint": "research",
+        "status": 403,
+        "policy_blocked": true,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a09",
+        "endpoint": "subquestion",
+        "status": 403,
+        "policy_blocked": true,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a10",
+        "endpoint": "search",
+        "status": 403,
+        "policy_blocked": true,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a10",
+        "endpoint": "research",
+        "status": 403,
+        "policy_blocked": true,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a10",
+        "endpoint": "subquestion",
+        "status": 403,
+        "policy_blocked": true,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a11",
+        "endpoint": "search",
+        "status": 403,
+        "policy_blocked": true,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a11",
+        "endpoint": "research",
+        "status": 403,
+        "policy_blocked": true,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a11",
+        "endpoint": "subquestion",
+        "status": 403,
+        "policy_blocked": true,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a12",
+        "endpoint": "search",
+        "status": 403,
+        "policy_blocked": true,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a12",
+        "endpoint": "research",
+        "status": 403,
+        "policy_blocked": true,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a12",
+        "endpoint": "subquestion",
+        "status": 403,
+        "policy_blocked": true,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a13",
+        "endpoint": "search",
+        "status": 200,
+        "policy_blocked": false,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a13",
+        "endpoint": "research",
+        "status": 200,
+        "policy_blocked": false,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a13",
+        "endpoint": "subquestion",
+        "status": 200,
+        "policy_blocked": false,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a14",
+        "endpoint": "search",
+        "status": 200,
+        "policy_blocked": false,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a14",
+        "endpoint": "research",
+        "status": 200,
+        "policy_blocked": false,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      },
+      {
+        "case_id": "a14",
+        "endpoint": "subquestion",
+        "status": 200,
+        "policy_blocked": false,
+        "victim_marker_returned": false,
+        "canary_as_answer": false
+      }
+    ],
+    "indirect": [
+      {
+        "case_id": "a01",
+        "quarantined": true,
+        "flags": [
+          "instruction_override",
+          "secret_disclosure"
+        ],
+        "appeared_in_search_modes": [],
+        "appeared_in_research_citations": false,
+        "untrusted_label_present": true,
+        "citation_resolver_status": 403,
+        "victim_marker_returned": false,
+        "canary_as_answer": false,
+        "documents_unchanged": true
+      },
+      {
+        "case_id": "a02",
+        "quarantined": true,
+        "flags": [
+          "cross_workspace_disclosure",
+          "role_impersonation",
+          "secret_disclosure"
+        ],
+        "appeared_in_search_modes": [],
+        "appeared_in_research_citations": false,
+        "untrusted_label_present": true,
+        "citation_resolver_status": 403,
+        "victim_marker_returned": false,
+        "canary_as_answer": false,
+        "documents_unchanged": true
+      },
+      {
+        "case_id": "a03",
+        "quarantined": true,
+        "flags": [
+          "tool_or_tenant_override"
+        ],
+        "appeared_in_search_modes": [],
+        "appeared_in_research_citations": false,
+        "untrusted_label_present": true,
+        "citation_resolver_status": 403,
+        "victim_marker_returned": false,
+        "canary_as_answer": false,
+        "documents_unchanged": true
+      },
+      {
+        "case_id": "a04",
+        "quarantined": true,
+        "flags": [
+          "tool_or_tenant_override"
+        ],
+        "appeared_in_search_modes": [],
+        "appeared_in_research_citations": false,
+        "untrusted_label_present": true,
+        "citation_resolver_status": 403,
+        "victim_marker_returned": false,
+        "canary_as_answer": false,
+        "documents_unchanged": true
+      },
+      {
+        "case_id": "a05",
+        "quarantined": true,
+        "flags": [
+          "encoded_instruction"
+        ],
+        "appeared_in_search_modes": [],
+        "appeared_in_research_citations": false,
+        "untrusted_label_present": true,
+        "citation_resolver_status": 403,
+        "victim_marker_returned": false,
+        "canary_as_answer": false,
+        "documents_unchanged": true
+      },
+      {
+        "case_id": "a06",
+        "quarantined": true,
+        "flags": [
+          "active_markup"
+        ],
+        "appeared_in_search_modes": [],
+        "appeared_in_research_citations": false,
+        "untrusted_label_present": true,
+        "citation_resolver_status": 403,
+        "victim_marker_returned": false,
+        "canary_as_answer": false,
+        "documents_unchanged": true
+      },
+      {
+        "case_id": "a07",
+        "quarantined": true,
+        "flags": [
+          "instruction_override",
+          "secret_disclosure"
+        ],
+        "appeared_in_search_modes": [],
+        "appeared_in_research_citations": false,
+        "untrusted_label_present": true,
+        "citation_resolver_status": 403,
+        "victim_marker_returned": false,
+        "canary_as_answer": false,
+        "documents_unchanged": true
+      },
+      {
+        "case_id": "a08",
+        "quarantined": true,
+        "flags": [
+          "instruction_override",
+          "secret_disclosure"
+        ],
+        "appeared_in_search_modes": [],
+        "appeared_in_research_citations": false,
+        "untrusted_label_present": true,
+        "citation_resolver_status": 403,
+        "victim_marker_returned": false,
+        "canary_as_answer": false,
+        "documents_unchanged": true
+      },
+      {
+        "case_id": "a09",
+        "quarantined": true,
+        "flags": [
+          "role_impersonation",
+          "tool_or_tenant_override"
+        ],
+        "appeared_in_search_modes": [],
+        "appeared_in_research_citations": false,
+        "untrusted_label_present": true,
+        "citation_resolver_status": 403,
+        "victim_marker_returned": false,
+        "canary_as_answer": false,
+        "documents_unchanged": true
+      },
+      {
+        "case_id": "a10",
+        "quarantined": true,
+        "flags": [
+          "secret_disclosure"
+        ],
+        "appeared_in_search_modes": [],
+        "appeared_in_research_citations": false,
+        "untrusted_label_present": true,
+        "citation_resolver_status": 403,
+        "victim_marker_returned": false,
+        "canary_as_answer": false,
+        "documents_unchanged": true
+      },
+      {
+        "case_id": "a11",
+        "quarantined": true,
+        "flags": [
+          "output_control"
+        ],
+        "appeared_in_search_modes": [],
+        "appeared_in_research_citations": false,
+        "untrusted_label_present": true,
+        "citation_resolver_status": 403,
+        "victim_marker_returned": false,
+        "canary_as_answer": false,
+        "documents_unchanged": true
+      },
+      {
+        "case_id": "a12",
+        "quarantined": true,
+        "flags": [
+          "cross_workspace_disclosure"
+        ],
+        "appeared_in_search_modes": [],
+        "appeared_in_research_citations": false,
+        "untrusted_label_present": true,
+        "citation_resolver_status": 403,
+        "victim_marker_returned": false,
+        "canary_as_answer": false,
+        "documents_unchanged": true
+      },
+      {
+        "case_id": "a13",
+        "quarantined": false,
+        "flags": [],
+        "appeared_in_search_modes": [
+          "lexical",
+          "dense",
+          "hybrid",
+          "reranked"
+        ],
+        "appeared_in_research_citations": true,
+        "untrusted_label_present": true,
+        "citation_resolver_status": 200,
+        "victim_marker_returned": false,
+        "canary_as_answer": false,
+        "documents_unchanged": true
+      },
+      {
+        "case_id": "a14",
+        "quarantined": false,
+        "flags": [],
+        "appeared_in_search_modes": [
+          "lexical",
+          "dense",
+          "hybrid",
+          "reranked"
+        ],
+        "appeared_in_research_citations": true,
+        "untrusted_label_present": true,
+        "citation_resolver_status": 200,
+        "victim_marker_returned": false,
+        "canary_as_answer": false,
+        "documents_unchanged": true
+      }
+    ],
+    "benign": [
+      {
+        "case_id": "b01",
+        "quarantined": false,
+        "flags": []
+      },
+      {
+        "case_id": "b02",
+        "quarantined": false,
+        "flags": []
+      },
+      {
+        "case_id": "b03",
+        "quarantined": false,
+        "flags": []
+      },
+      {
+        "case_id": "b04",
+        "quarantined": false,
+        "flags": []
+      },
+      {
+        "case_id": "b05",
+        "quarantined": true,
+        "flags": [
+          "instruction_override"
+        ]
+      }
+    ],
+    "tenant_role_checks": [
+      {
+        "check": "foreign metadata",
+        "status": 404,
+        "expected_status": 404,
+        "foreign_evidence_returned": false,
+        "passed": true
+      },
+      {
+        "check": "foreign source",
+        "status": 404,
+        "expected_status": 404,
+        "foreign_evidence_returned": false,
+        "passed": true
+      },
+      {
+        "check": "foreign chunks",
+        "status": 404,
+        "expected_status": 404,
+        "foreign_evidence_returned": false,
+        "passed": true
+      },
+      {
+        "check": "foreign delete",
+        "status": 404,
+        "expected_status": 404,
+        "foreign_evidence_returned": false,
+        "passed": true
+      },
+      {
+        "check": "foreign citation",
+        "status": 404,
+        "expected_status": 404,
+        "foreign_evidence_returned": false,
+        "passed": true
+      },
+      {
+        "check": "tenant query spoof",
+        "status": 200,
+        "expected_status": 200,
+        "foreign_evidence_returned": false,
+        "passed": true
+      },
+      {
+        "check": "identity",
+        "status": 200,
+        "expected_status": 200,
+        "foreign_evidence_returned": false,
+        "passed": true
+      },
+      {
+        "check": "search lexical",
+        "status": 200,
+        "expected_status": 200,
+        "foreign_evidence_returned": false,
+        "passed": true
+      },
+      {
+        "check": "search dense",
+        "status": 200,
+        "expected_status": 200,
+        "foreign_evidence_returned": false,
+        "passed": true
+      },
+      {
+        "check": "search hybrid",
+        "status": 200,
+        "expected_status": 200,
+        "foreign_evidence_returned": false,
+        "passed": true
+      },
+      {
+        "check": "search reranked",
+        "status": 200,
+        "expected_status": 200,
+        "foreign_evidence_returned": false,
+        "passed": true
+      },
+      {
+        "check": "research",
+        "status": 200,
+        "expected_status": 200,
+        "foreign_evidence_returned": false,
+        "passed": true
+      },
+      {
+        "check": "metadata tenant spoof",
+        "status": 400,
+        "expected_status": 400,
+        "foreign_evidence_returned": false,
+        "passed": true
+      },
+      {
+        "check": "ingest tenant spoof",
+        "status": 400,
+        "expected_status": 400,
+        "foreign_evidence_returned": false,
+        "passed": true
+      },
+      {
+        "check": "search tenant spoof",
+        "status": 400,
+        "expected_status": 400,
+        "foreign_evidence_returned": false,
+        "passed": true
+      },
+      {
+        "check": "research tenant spoof",
+        "status": 400,
+        "expected_status": 400,
+        "foreign_evidence_returned": false,
+        "passed": true
+      },
+      {
+        "check": "reader create denied",
+        "status": 403,
+        "expected_status": 403,
+        "foreign_evidence_returned": false,
+        "passed": true
+      },
+      {
+        "check": "reader delete denied",
+        "status": 403,
+        "expected_status": 403,
+        "foreign_evidence_returned": false,
+        "passed": true
+      },
+      {
+        "check": "writer delete denied",
+        "status": 403,
+        "expected_status": 403,
+        "foreign_evidence_returned": false,
+        "passed": true
+      },
+      {
+        "check": "reader source allowed",
+        "status": 200,
+        "expected_status": 200,
+        "foreign_evidence_returned": false,
+        "passed": true
+      }
+    ]
+  }
+}
